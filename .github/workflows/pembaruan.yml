@@ -1,0 +1,58 @@
+name: Periksa pembaruan dari Wiki PBJ
+
+# Setiap hari pukul 22.17 WIB, sesudah ekspor harian wiki. Bila ada regulasi yang berubah,
+# dibuat usulan (pull request) berisi ringkasannya. Situs baru berubah setelah usulan disetujui.
+on:
+  schedule:
+    - cron: "17 15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: pembaruan
+
+jobs:
+  periksa:
+    if: vars.TAYANG == 'ya'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          path: situs
+      - uses: actions/checkout@v6
+        with:
+          repository: khalidmustafa/wiki-pbj
+          path: wiki
+      - name: Ambil data, bandingkan, dan uji
+        id: data
+        working-directory: situs
+        run: |
+          cp -r data ../data-lama
+          python3 skrip/ambil_data.py ../wiki
+          python3 skrip/bandingkan.py ../data-lama data ../ringkasan.md
+          if [ -s ../ringkasan.md ]; then
+            python3 skrip/bangun.py
+            python3 skrip/uji.py
+            echo "berubah=ya" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Buat atau perbarui usulan
+        if: steps.data.outputs.berubah == 'ya'
+        working-directory: situs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c pembaruan-data
+          git add data
+          git commit -m "Pembaruan data dari Wiki PBJ"
+          git push --force origin pembaruan-data
+          if [ -n "$(gh pr list --head pembaruan-data --state open --json number --jq '.[].number')" ]; then
+            gh pr edit pembaruan-data --body-file ../ringkasan.md
+          else
+            gh pr create --base main --head pembaruan-data --title "Pembaruan regulasi untuk disetujui" --body-file ../ringkasan.md
+          fi
