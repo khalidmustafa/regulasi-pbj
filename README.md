@@ -18,4 +18,4 @@ Bangun dan uji (Python 3, tanpa dependensi):
     python3 skrip/bangun.py
     python3 skrip/uji.py
 
-Setiap hari `pembaruan.yml` membandingkan data dengan wiki. Bila ada perubahan, dibuat pull request untuk disetujui; situs berubah setelah digabungkan ke `main`. Kedua alur kerja hanya aktif bila variabel repositori `TAYANG` bernilai `ya`. Agar pull request dapat dibuat, aktifkan "Allow GitHub Actions to create and approve pull requests" di Settings, Actions, General.
+Setiap hari `pembaruan.yml` membandingkan data dengan wiki. Bila ada perubahan, dibuat pull request untuk disetujui; situs berubah setelah digabungkan ke `main`. Agar pull request dapat dibuat, aktifkan "Allow GitHub Actions to create and approve pull requests" di Settings, Actions, General.

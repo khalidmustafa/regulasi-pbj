@@ -1,6 +1,6 @@
 name: Terbitkan situs
 
-# Menayangkan isi main. Tidak berjalan sebelum variabel repositori TAYANG diisi "ya".
+# Menayangkan isi main setiap kali berubah.
 on:
   push:
     branches: [main]
@@ -17,7 +17,6 @@ concurrency:
 
 jobs:
   terbitkan:
-    if: vars.TAYANG == 'ya'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     environment:
