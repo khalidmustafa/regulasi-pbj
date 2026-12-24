@@ -11,6 +11,7 @@ Data diambil dari [Wiki PBJ](https://wiki.pengadaan.id). Status dan kutipan dipe
 | `isi/tautan-tambahan.json` | Tautan resmi yang belum tercatat di wiki |
 | `isi/pdf.json` | Daftar PDF: nama berkas, ukuran, dan sidik SHA-256 |
 | `aset/`, `skrip/` | Tampilan, pencarian, dan pembuat situs |
+| `hosting/berkas.htaccess` | Salinan `.htaccess` di berkas.pengadaan.id; `?unduh=1` membuat PDF langsung diunduh |
 
 Bangun dan uji (Python 3, tanpa dependensi):
 

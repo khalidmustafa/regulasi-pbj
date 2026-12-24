@@ -41,6 +41,6 @@ footer{background:var(--soft);margin-top:24px}footer .w{padding-block:28px;font-
 #lagi{margin-top:20px;width:100%}
 @media(max-width:900px){.dft,.rinci{grid-template-columns:minmax(0,1fr);gap:28px}.sar{grid-template-columns:1fr 1fr}.rinci aside{order:-1}}
 @media(max-width:480px){form button{padding-inline:16px}dl div{grid-template-columns:112px 1fr}}
-.berkas{display:grid;gap:10px;margin-top:12px}.berkas a{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:48px;padding:8px 14px;border:1px solid var(--line);border-radius:6px;text-decoration:none;font-weight:600}.berkas a:hover{background:var(--soft)}.berkas span{color:var(--mut);font-weight:400;font-size:15px;flex:none}
+.berkas{display:grid;gap:10px;margin-top:12px}.berkas div{display:flex;gap:8px}.berkas a:first-child{flex:1;min-width:0}.berkas a{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:48px;padding:8px 14px;border:1px solid var(--line);border-radius:6px;text-decoration:none;font-weight:600}.berkas a:hover{background:var(--soft)}.berkas span{color:var(--mut);font-weight:400;font-size:15px;flex:none}
 .lompat{position:absolute;left:-9999px}.lompat:focus{left:8px;top:8px;background:var(--acc);color:#1a1a1a;padding:12px;z-index:9}
 @media print{header,footer,#hero,.aksi,#saring-pasal{display:none}.band{background:none;color:#000}}

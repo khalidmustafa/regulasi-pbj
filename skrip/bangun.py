@@ -54,7 +54,7 @@ def rinci(r):
     host = urlsplit(r['url']).netloc if r['url'] else ''
     berkas = PDF.get(r['id'], []) if PDF_ON else []
     aksi = ''
-    if berkas: aksi += f'<a class="utama" href="{e(S["alamat_pdf"])}/{quote(berkas[0]["nama"])}">Buka PDF ({ukuran(berkas[0]["byte"])})</a>'
+    if berkas: aksi += f'<a class="utama" href="{e(S["alamat_pdf"])}/{quote(berkas[0]["nama"])}">Buka PDF ({ukuran(berkas[0]["byte"])})</a><a href="{e(S["alamat_pdf"])}/{quote(berkas[0]["nama"])}?unduh=1">Unduh PDF</a>'
     if host: aksi += f'<a class="{"" if berkas else "utama"}" href="{e(r["url"])}" rel="noopener">Naskah di {e(host)}</a>'
     teks = f'{r["judul"]} ({r["s"]}) {BASE}/{r["id"]}/'
     aksi += f'<button id="salin" type="button" data-t="{e(r["judul"])}">Salin judul lengkap</button><a href="https://wa.me/?text={quote(teks)}" rel="noopener">Bagikan lewat WhatsApp</a>'
@@ -63,7 +63,7 @@ def rinci(r):
     pas = PASAL.get(r['id'], [])
     kut = (f'<p class="m">Pasal pilihan, bukan naskah lengkap.</p><input id="saring-pasal" type="search" placeholder="Saring pasal atau kata" aria-label="Saring kutipan pasal"><p id="nihil" hidden>Tidak ada kutipan yang cocok.</p>'
         + ''.join(f'<details id="{p[0].lower()}"{" open" if i == 0 else ""}><summary>{e(p[1])}</summary><p>{e(p[2])}</p></details>' for i, p in enumerate(pas))) if pas else '<p class="m">Belum ada kutipan pasal untuk regulasi ini.</p>'
-    bk = f'<div class="blok"><h2>Berkas</h2><div class="berkas">'+''.join(f'<a href="{e(S["alamat_pdf"])}/{quote(b["nama"])}">{e(b["label"])}<span>PDF, {ukuran(b["byte"])}</span></a>' for b in berkas)+'</div><p class="m" style="margin-top:8px">Salinan arsip KMP. Rujukan utama tetap naskah di instansi penerbit.</p></div>' if berkas else ''
+    bk = f'<div class="blok"><h2>Berkas</h2><div class="berkas">'+''.join(f'<div><a href="{e(S["alamat_pdf"])}/{quote(b["nama"])}">{e(b["label"])}<span>PDF, {ukuran(b["byte"])}</span></a><a class="unduh" href="{e(S["alamat_pdf"])}/{quote(b["nama"])}?unduh=1" aria-label="Unduh {e(b["label"])}">Unduh</a></div>' for b in berkas)+'</div><p class="m" style="margin-top:8px">Salinan arsip KMP. Rujukan utama tetap naskah di instansi penerbit.</p></div>' if berkas else ''
     riw = ''.join(f'<h3>{e(a)}</h3><ul>'+''.join(f'<li>{nama(x)}</li>' for x in b)+'</ul>' for a, b in g.items()) or '<p class="m">Belum tercatat perubahan atau pencabutan.</p>'
     isi = f'''<div class="band jdl"><div class="w"><a href="../daftar/">Semua regulasi</a><p class="kode">{e(r['kode'])} <span class="s {k}">{e(r['s'])}</span></p><h1>{e(r['tentang'])}</h1><div class="aksi">{aksi}</div>{'' if host or berkas else '<p style="margin-top:12px">Tautan naskah resmi belum tercatat.</p>'}</div></div>
 <section><div class="w">{aw}<div class="rinci"><div class="blok"><h2>Kutipan pasal{f" ({len(pas)})" if pas else ""}</h2>{kut}</div><aside>{bk}<div class="blok"><h2>Data regulasi</h2><dl>{dl}</dl></div><div class="blok riw"><h2>Riwayat</h2>{riw}</div></aside></div></div></section><script src="../aset/{aset['rinci.js']}"></script>'''

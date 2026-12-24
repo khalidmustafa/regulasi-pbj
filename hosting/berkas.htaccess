@@ -1,0 +1,8 @@
+Options -Indexes
+RedirectMatch 302 ^/$ https://regulasi.pengadaan.id/
+<IfModule mod_headers.c>
+RewriteEngine On
+RewriteCond %{QUERY_STRING} (^|&)unduh=1(&|$)
+RewriteRule \.pdf$ - [E=UNDUH:1]
+Header set Content-Disposition "attachment" env=UNDUH
+</IfModule>
