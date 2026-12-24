@@ -15,11 +15,17 @@ def tgl(s):
 kls = lambda s: '' if s == 'Berlaku' else 'u' if re.search('^Berlaku|sebagian', s) else 'x'
 ukuran = lambda b: f'{b/2**20:.1f}'.replace('.', ',')+' MB' if b >= 2**20 else f'{max(1, b//1024)} KB'
 aset = {}
+panjang = lambda r: re.sub(rf'/{r["y"]}$', f' Tahun {r["y"]}', r['kode'])
+berlaku = lambda r: kls(r['s']) != 'x'
+JUDUL_KEL = {'pbj':'Regulasi PBJ Pemerintah','konstruksi':'Regulasi Jasa Konstruksi','bumn':'Regulasi Pengadaan BUMN, BUMD, dan BLU','keuangan':'Regulasi Keuangan Negara dan Daerah terkait Pengadaan','pajak':'Regulasi Perpajakan terkait Pengadaan','usaha':'Regulasi Usaha, Perizinan, dan Tenaga Kerja terkait Pengadaan','infra':'Regulasi Infrastruktur, Energi, dan Lahan','pegawai':'Regulasi Aparatur dan Kelembagaan Pengadaan','hukum':'Regulasi Hukum dan Penegakan terkait Pengadaan','lain':'Regulasi Lain terkait Pengadaan'}
+ldjson = lambda d: '<script type="application/ld+json">'+json.dumps(d, ensure_ascii=False).replace('<', '\\u003c')+'</script>'
+def remah(*a):
+    return {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i,'name':n,'item':f'{BASE}/{u}'} for i, (n, u) in enumerate(a, 1)]}
 def tulis(f, s):
     os.makedirs(os.path.dirname(f'{P}/{f}') or P, exist_ok=True); open(f'{P}/{f}', 'w', encoding='utf-8').write(s)
 def halaman(jalur, judul, desk, isi, naik, aktif='', kecil=True, cari=True, tambahan='', noindex=False):
     nav = ''.join(f'<a href="{naik}{h}"{" aria-current=page" if k == aktif else ""}>{l}</a>' for k, h, l in (('beranda','./' if not naik else '','Beranda'), ('daftar','daftar/','Semua regulasi'), ('tentang','tentang/','Tentang')))
-    hero = f'''<div class="band{' kecil' if kecil else ''}" id="hero"><div class="w">{'' if kecil else '<h1>Cari regulasi pengadaan dan status berlakunya</h1>'}
+    hero = f'''<div class="band{' kecil' if kecil else ''}" id="hero"><div class="w">{'' if kecil else '<h1>Regulasi PBJ: cari peraturan pengadaan dan status berlakunya</h1>'}
 <form id="f" role="search" action="{naik}daftar/"><input id="q" name="q" type="search" autocomplete="off" aria-label="Kata kunci" placeholder="Nomor, judul, atau kata kunci"><button>Cari</button></form>
 <label class="cek"><input type="checkbox" id="isi" name="isi" value="1" form="f">Cari juga di isi pasal</label>{'' if kecil else f"""<div class="contoh">Contoh: <a href="daftar/?q=perpres+16+tahun+2018">perpres 16 tahun 2018</a><a href="daftar/?q=katalog+elektronik">katalog elektronik</a><a href="daftar/?q=jaminan+pelaksanaan&amp;isi=1">jaminan pelaksanaan (isi pasal)</a></div>"""}</div></div>''' if cari else ''
     kan = '' if noindex else f'<link rel="canonical" href="{BASE}/{jalur}">'
@@ -65,26 +71,40 @@ def rinci(r):
         + ''.join(f'<details id="{p[0].lower()}"{" open" if i == 0 else ""}><summary>{e(p[1])}</summary><p>{e(p[2])}</p></details>' for i, p in enumerate(pas))) if pas else '<p class="m">Belum ada kutipan pasal untuk regulasi ini.</p>'
     bk = f'<div class="blok"><h2>Berkas</h2><div class="berkas">'+''.join(f'<div><a href="{e(S["alamat_pdf"])}/{quote(b["nama"])}">{e(b["label"])}<span>PDF, {ukuran(b["byte"])}</span></a><a class="unduh" href="{e(S["alamat_pdf"])}/{quote(b["nama"])}?unduh=1" aria-label="Unduh {e(b["label"])}">Unduh</a></div>' for b in berkas)+'</div><p class="m" style="margin-top:8px">Salinan arsip KMP. Rujukan utama tetap naskah di instansi penerbit.</p></div>' if berkas else ''
     riw = ''.join(f'<h3>{e(a)}</h3><ul>'+''.join(f'<li>{nama(x)}</li>' for x in b)+'</ul>' for a, b in g.items()) or '<p class="m">Belum tercatat perubahan atau pencabutan.</p>'
-    isi = f'''<div class="band jdl"><div class="w"><a href="../daftar/">Semua regulasi</a><p class="kode">{e(r['kode'])} <span class="s {k}">{e(r['s'])}</span></p><h1>{e(r['tentang'])}</h1><div class="aksi">{aksi}</div>{'' if host or berkas else '<p style="margin-top:12px">Tautan naskah resmi belum tercatat.</p>'}</div></div>
+    isi = f'''<div class="band jdl"><div class="w"><a href="../daftar/">Semua regulasi</a> / <a href="../kelompok/{r['kel']}/">{e(KEL[r['kel']])}</a><p class="kode">{e(r['kode'])} <span class="s {k}">{e(r['s'])}</span></p><h1>{e(r['tentang'])}</h1><div class="aksi">{aksi}</div>{'' if host or berkas else '<p style="margin-top:12px">Tautan naskah resmi belum tercatat.</p>'}</div></div>
 <section><div class="w">{aw}<div class="rinci"><div class="blok"><h2>Kutipan pasal{f" ({len(pas)})" if pas else ""}</h2>{kut}</div><aside>{bk}<div class="blok"><h2>Data regulasi</h2><dl>{dl}</dl></div><div class="blok riw"><h2>Riwayat</h2>{riw}</div></aside></div></div></section><script src="../aset/{aset['rinci.js']}"></script>'''
     ld = {'@context':'https://schema.org','@type':'Legislation','name':r['judul'],'legislationIdentifier':r['kode'],'legislationType':r['jenis'],'inLanguage':'id','url':f'{BASE}/{r["id"]}/','legislationLegalForce':'https://schema.org/'+('NotInForce' if k == 'x' else 'PartiallyInForce' if 'sebagian' in r['s'] else 'InForce')}
     if r['mulai']: ld['legislationDateVersion'] = r['mulai']
     if r['url']: ld['sameAs'] = r['url']
-    desk = f'Status: {r["s"]}. {r["judul"]}. Riwayat perubahan'+(f', {len(pas)} kutipan pasal,' if pas else '')+' dan naskah resmi.'
-    return halaman(r['id']+'/', f'{r["kode"]} tentang {r["tentang"]} | {NAMA}', desk[:300], isi, '../', tambahan='<script type="application/ld+json">'+json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c')+'</script>')
+    desk = f'{panjang(r)}: {r["s"].lower()}. {r["judul"]}. Riwayat perubahan'+(f', {len(pas)} kutipan pasal,' if pas else '')+(' serta PDF.' if berkas else ' dan tautan naskah resmi.' if r['url'] else '.')
+    return halaman(r['id']+'/', f'{panjang(r)} tentang {r["tentang"]}{" (Dicabut)" if r["s"] == "Dicabut" else ""}{": status dan PDF" if berkas else ""} | {NAMA}', desk[:300], isi, '../', tambahan=ldjson(ld)+ldjson(remah(('Beranda', ''), (KEL[r['kel']], f'kelompok/{r["kel"]}/'), (r['kode'], r['id']+'/'))))
 def beranda():
-    kel = ''.join(f'<a href="daftar/?kel={k}">{e(l)}<b>{sum(r["kel"] == k for r in R)}</b></a>' for k, l in META['kel'])
+    kel = ''.join(f'<a href="kelompok/{k}/">{e(l)}<b>{sum(r["kel"] == k for r in R)}</b></a>' for k, l in META['kel'])
     inti = [BY[i] for i in ('perpres-16-2018','perpres-12-2021','perpres-46-2025','peraturan-lkpp-3-2026','peraturan-lkpp-2-2026','peraturan-lkpp-11-2021') if i in BY]
+    p16 = BY.get('perpres-16-2018'); dasar = ''
+    if p16 and berlaku(p16):
+        ub = sorted((BY[i] for a, i, _ in p16['riw'] if a == 'Diubah dengan' and i), key=lambda r: r['mulai'])
+        tl = lambda i, l=None: f'<a href="{i}/">{e(l or panjang(BY[i]))}</a>'
+        dasar = f'Dasar utama pengadaan barang/jasa pemerintah adalah {tl(p16["id"])}'+(', yang diubah dengan '+' dan terakhir dengan '.join(tl(r['id']) for r in ub) if 0 < len(ub) < 3 else ', beserta perubahannya: '+', '.join(tl(r['id']) for r in ub) if ub else '')+'.'
+        pd = [f'{tl(i)} untuk {u}' for i, u in (('peraturan-lkpp-11-2021','perencanaan'), ('peraturan-lkpp-3-2026','persiapan dan pelaksanaan melalui penyedia'), ('peraturan-lkpp-3-2021','swakelola'), ('peraturan-lkpp-2-2026','katalog elektronik')) if i in BY and berlaku(BY[i])]
+        dasar += ' Pedoman pelaksanaannya antara lain '+', '.join(pd[:-1])+', dan '+pd[-1]+'.' if len(pd) > 2 else ''
+        dasar = f'<section><div class="w"><div class="ringkas"><h2>Regulasi PBJ yang berlaku sekarang</h2><p>{dasar}</p><p>Status menurut data per {tgl(META["tanggal"])}. <a href="kelompok/pbj/">Lihat semua regulasi PBJ pemerintah</a></p></div></div></section>'
     baru = sorted((r for r in R if r['mulai']), key=lambda r: r['mulai'], reverse=True)[:6]
-    isi = f'''<section><div class="w"><h2>Telusuri menurut kelompok</h2><div class="kel">{kel}</div></div></section><section><div class="w dua"><div><h2>Rujukan utama pengadaan pemerintah</h2><ul>{''.join(baris(r, '') for r in inti)}</ul></div><div><h2>Paling baru mulai berlaku</h2><ul>{''.join(baris(r, '', f'<p class="m">Berlaku sejak {tgl(r["mulai"])}</p>') for r in baru)}</ul></div></div></section>'''
-    return halaman('', f'{NAMA}: cari peraturan dan status berlakunya', f'Pustaka {len(R)} regulasi pengadaan barang/jasa pemerintah, BUMN, BUMD, dan BLU beserta status hukum, riwayat perubahan, dan kutipan pasal.', isi, '', 'beranda', kecil=False)
+    isi = dasar+f'''<section><div class="w"><h2>Telusuri menurut kelompok</h2><div class="kel">{kel}</div></div></section><section><div class="w dua"><div><h2>Rujukan utama pengadaan pemerintah</h2><ul>{''.join(baris(r, '') for r in inti)}</ul></div><div><h2>Paling baru mulai berlaku</h2><ul>{''.join(baris(r, '', f'<p class="m">Berlaku sejak {tgl(r["mulai"])}</p>') for r in baru)}</ul></div></div></section>'''
+    return halaman('', f'{NAMA}: Peraturan Pengadaan Barang/Jasa Terbaru dan Statusnya', f'Pustaka {len(R)} regulasi pengadaan barang/jasa pemerintah, BUMN, BUMD, dan BLU beserta status hukum, riwayat perubahan, dan kutipan pasal.', isi, '', 'beranda', kecil=False, tambahan=ldjson({'@context':'https://schema.org','@type':'WebSite','name':NAMA,'alternateName':['Regulasi Pengadaan', urlsplit(BASE).netloc],'url':BASE+'/','inLanguage':'id','publisher':{'@type':'Organization','name':'KMP','url':'https://kmp.co.id'}}))
 def daftar():
     def op(id, judul, semua, arr): return f'<label>{judul}<select id="s-{id}"><option value="">{semua}</option>'+''.join(f'<option value="{e(str(v))}">{e(str(l))}</option>' for v, l in arr)+'</select></label>'
     u = lambda k, **a: [(x, x) for x in sorted({r[k] for r in R}, **a)]
     sar = op('kel','Kelompok','Semua kelompok',META['kel'])+op('jenis','Jenis','Semua jenis',u('jenis'))+op('y','Tahun','Semua tahun',u('y', reverse=True))+op('s','Status','Semua status',u('s'))
     urut = sorted(R, key=lambda r: (r['y'], r['mulai']), reverse=True)
-    isi = f'<section><div class="w dft"><div class="sar">{sar}<button id="hapus" type="button">Hapus saringan</button></div><div><h2 id="jml" aria-live="polite">{len(R)} regulasi</h2><ul id="hasil">{"".join(baris(r, "../") for r in urut)}</ul><button id="lagi" type="button" hidden>Tampilkan lebih banyak</button></div></div></section><script src="../aset/{aset["daftar.js"]}"></script>'
-    return halaman('daftar/', f'Semua regulasi | {NAMA}', f'Daftar {len(R)} regulasi pengadaan, dapat disaring menurut kelompok, jenis, tahun, dan status.', isi, '../', 'daftar')
+    isi = f'<section><div class="w dft"><h1 class="jh">Daftar regulasi PBJ</h1><div class="sar">{sar}<button id="hapus" type="button">Hapus saringan</button></div><div><h2 id="jml" aria-live="polite">{len(R)} regulasi</h2><ul id="hasil">{"".join(baris(r, "../") for r in urut)}</ul><button id="lagi" type="button" hidden>Tampilkan lebih banyak</button></div></div></section><script src="../aset/{aset["daftar.js"]}"></script>'
+    return halaman('daftar/', f'Daftar Regulasi Pengadaan Barang/Jasa (PBJ) dan Statusnya | {NAMA}', f'Daftar {len(R)} regulasi pengadaan, dapat disaring menurut kelompok, jenis, tahun, dan status.', isi, '../', 'daftar')
+def kelompok(k):
+    a = sorted((r for r in R if r['kel'] == k), key=lambda r: (r['y'], r['mulai']), reverse=True); h = [r for r in a if berlaku(r)]; x = [r for r in a if not berlaku(r)]
+    bag = lambda j, L: f'<h2>{j} ({len(L)})</h2><ul>{"".join(baris(r, "../../") for r in L)}</ul>' if L else ''
+    lain = ''.join(f'<li><a href="../{q}/">{e(l)}</a></li>' for q, l in META['kel'] if q != k)
+    isi = f'<section><div class="w t"><h1>{e(JUDUL_KEL[k])}</h1><p>{len(a)} regulasi, {len(h)} di antaranya masih berlaku. Data per {tgl(META["tanggal"])}.</p>{bag("Masih berlaku", h)}{bag("Tidak berlaku lagi", x)}<h2>Kelompok lain</h2><ul>{lain}</ul></div></section>'
+    return halaman(f'kelompok/{k}/', f'{JUDUL_KEL[k]}: Daftar dan Status | {NAMA}', f'{JUDUL_KEL[k]}: {len(a)} regulasi, {len(h)} masih berlaku. Antara lain '+', '.join(r['kode'] for r in h[:4])+'. Lengkap dengan status, riwayat perubahan, dan naskahnya.', isi, '../../', 'daftar', tambahan=ldjson(remah(('Beranda', ''), (KEL[k], f'kelompok/{k}/'))))
 def tentang():
     c = sum(not r['url'] for r in R)
     np = f'<li><b>Berkas PDF.</b> {len(PDF)} regulasi mempunyai salinan PDF dari arsip KMP. Salinan yang tidak lengkap atau hasil ketik ulang tidak ditampilkan.</li>' if PDF_ON else ''
@@ -95,10 +115,12 @@ for f in os.listdir(A+'/aset'):
     b = open(f'{A}/aset/{f}', 'rb').read(); n, x = f.rsplit('.', 1)
     aset[f] = f if x == 'svg' else f'{n}.{hashlib.sha256(b).hexdigest()[:8]}.{x}'; open(f'{P}/aset/{aset[f]}', 'wb').write(b)
 tulis('index.html', beranda()); tulis('daftar/index.html', daftar()); tulis('tentang/index.html', tentang())
+for k in KEL: tulis(f'kelompok/{k}/index.html', kelompok(k))
 for r in R: tulis(r['id']+'/index.html', rinci(r))
 tulis('404.html', halaman('404', f'Halaman tidak ditemukan | {NAMA}', 'Halaman tidak ditemukan.', '<section><div class="w t"><h1>Halaman tidak ditemukan</h1><p>Periksa kembali alamatnya, atau cari regulasinya lewat kotak pencarian di atas.</p></div></section>', '/', noindex=True))
 tulis('data/regulasi.json', json.dumps([{k: r[k] for k in ('id','kode','jenis','n','y','judul','tentang','s','mulai','kel')} for r in R], ensure_ascii=False, separators=(',', ':')))
 shutil.copyfile(A+'/data/pasal.json', P+'/data/pasal.json')
-tulis('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{BASE}/{u}</loc></url>' for u in ['', 'daftar/', 'tentang/']+[r['id']+'/' for r in R])+'</urlset>')
+tulis('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{BASE}/{u}</loc></url>' for u in ['', 'daftar/', 'tentang/']+[f'kelompok/{k}/' for k in KEL]+[r['id']+'/' for r in R])+'</urlset>')
 tulis('robots.txt', f'User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n'); tulis('CNAME', urlsplit(BASE).netloc+'\n'); tulis('.nojekyll', '')
-print(len(R)+4, 'halaman; PDF', 'tampil' if PDF_ON else 'belum tampil')
+if S.get('google'): tulis(S['google'], 'google-site-verification: '+S['google'])  # bukti kepemilikan Search Console, jangan dihapus
+print(len(R)+4+len(KEL), 'halaman; PDF', 'tampil' if PDF_ON else 'belum tampil')
