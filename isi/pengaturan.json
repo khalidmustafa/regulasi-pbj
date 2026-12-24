@@ -2,6 +2,6 @@
  "nama": "Regulasi Pengadaan",
  "alamat": "https://regulasi.pengadaan.id",
  "alamat_pdf": "https://berkas.pengadaan.id/regulasi",
- "pdf_tayang": false,
+ "pdf_tayang": true,
  "tautan_lapor": "https://github.com/khalidmustafa/wiki-pbj/issues/new?template=usulan-perbaikan.yml"
 }
