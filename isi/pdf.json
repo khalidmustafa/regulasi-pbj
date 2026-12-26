@@ -23,6 +23,14 @@
    "sha256": "19daa51a5727c61379c297bbf21f451e6e43d77167359156bf984777f4c12672"
   }
  ],
+ "pmk-76-2025": [
+  {
+   "nama": "pmk-76-2025.pdf",
+   "label": "Naskah",
+   "byte": 2419805,
+   "sha256": "2dab9e766f76a20e8451724f7e5eddc5cd2f4d3dd4c11e5ab03f7517dede7d1b"
+  }
+ ],
  "permendagri-79-2018": [
   {
    "nama": "permendagri-79-2018.pdf",
@@ -87,6 +95,14 @@
    "sha256": "117f681ebd049e02d886864e49ad20104cfd4001f613e2c208271a80eec81d47"
   }
  ],
+ "permen-pupr-1-2022": [
+  {
+   "nama": "permen-pupr-1-2022.pdf",
+   "label": "Naskah",
+   "byte": 21698086,
+   "sha256": "a2459f3533586435d7161d4d2e36c464023ed46bd21bc78e71c33ba8566fc9f9"
+  }
+ ],
  "surat-edaran-bersama-2-2024": [
   {
    "nama": "surat-edaran-bersama-2-2024.pdf",
@@ -103,12 +119,52 @@
    "sha256": "0c1a1c6d72816fb468be1f4cc0fc252a822e01f57b463cd011c235dd5c76ee8a"
   }
  ],
+ "uu-22-2001": [
+  {
+   "nama": "uu-22-2001.pdf",
+   "label": "Naskah",
+   "byte": 181223,
+   "sha256": "e0811a77f874ff52a17b8f69509afba445ab112d3868637853c87ddfe962c02a"
+  }
+ ],
+ "uu-6-2023": [
+  {
+   "nama": "uu-6-2023.pdf",
+   "label": "Naskah",
+   "byte": 85354383,
+   "sha256": "de73c84f11d4e721a4c0e66cadadac7f698941ec8adff5934e70f32dc885fdae"
+  }
+ ],
  "uu-1-2004": [
   {
    "nama": "uu-1-2004.pdf",
    "label": "Naskah",
    "byte": 237268,
    "sha256": "3ff00b533626a97e9935c09d42ec443000598b3a43cab4063b9cacc104bc9946"
+  }
+ ],
+ "pp-23-2005": [
+  {
+   "nama": "pp-23-2005.pdf",
+   "label": "Naskah",
+   "byte": 156135,
+   "sha256": "bc87e8ce2a8a2645c32af2580270f8b553c70af8066a30e37085422af73f646e"
+  }
+ ],
+ "pp-74-2012": [
+  {
+   "nama": "pp-74-2012.pdf",
+   "label": "Naskah",
+   "byte": 257946,
+   "sha256": "fbdc923478143482f706d6a89a05ed01fc85b78ea9bdc74ff9ecda785459a379"
+  }
+ ],
+ "perpres-26-2026": [
+  {
+   "nama": "perpres-26-2026.pdf",
+   "label": "Naskah",
+   "byte": 837324,
+   "sha256": "5a9bff42a8b7ddf39788eaa8fb7a09d604ca6577f1c7fb8187cfa6773b916c74"
   }
  ],
  "pmk-129-2020": [
@@ -125,6 +181,22 @@
    "label": "Naskah",
    "byte": 1689618,
    "sha256": "8f65313aea7c63c749a1b4e11bac3ec0151713c5029dfe6eba79b6f1525d44f2"
+  }
+ ],
+ "permen-esdm-5-2022": [
+  {
+   "nama": "permen-esdm-5-2022.pdf",
+   "label": "Naskah",
+   "byte": 1565409,
+   "sha256": "4c02846926cd74c4ca161e75931183629e3c6cf74acd6797b0315f800639df74"
+  }
+ ],
+ "permen-esdm-10-2026": [
+  {
+   "nama": "permen-esdm-10-2026.pdf",
+   "label": "Naskah",
+   "byte": 1861391,
+   "sha256": "8c9101b1fa6113f513eb2a00e152342c8ed13a36ac3c1f006e5edbc59e0e1c78"
   }
  ],
  "kuhperdata": [
@@ -199,6 +271,14 @@
    "sha256": "3f5f134d6b4741396ba7a1f89a15ffdaf5a4b3479aa64f9507ba4ce6168be03a"
   }
  ],
+ "pp-45-2013": [
+  {
+   "nama": "pp-45-2013.pdf",
+   "label": "Naskah",
+   "byte": 578338,
+   "sha256": "ba8f3f75d0de574876cde3cc46d7eececa888cadc8f9e8ac9411a24a8a9ffe75"
+  }
+ ],
  "pp-50-2018": [
   {
    "nama": "pp-50-2018.pdf",
@@ -245,6 +325,14 @@
    "label": "Naskah",
    "byte": 3798392,
    "sha256": "3f68b334f4979a2e81adf92f63c7d13fb2e35e43183cb0075840c4f4338d2e0a"
+  }
+ ],
+ "pp-18-2016": [
+  {
+   "nama": "pp-18-2016.pdf",
+   "label": "Naskah",
+   "byte": 3244912,
+   "sha256": "d427bedabda1b4c2bed01bf23f2decde258354f608eba1a4e68a82e778691838"
   }
  ],
  "pp-72-2019": [
@@ -405,12 +493,28 @@
    "sha256": "1ce1cf4cad7fdfd04d3d8cf2f3f2dc9e1373062c9a5c5fd90184acfcf4adbf23"
   }
  ],
+ "surat-edaran-29-2020": [
+  {
+   "nama": "surat-edaran-29-2020.pdf",
+   "label": "Naskah",
+   "byte": 97534,
+   "sha256": "279bf7276db11c1b847624b5f54eadef9957ef66a52bcd47fbc0f1fe2ddaceaa"
+  }
+ ],
  "peraturan-lkpp-7-2021": [
   {
    "nama": "peraturan-lkpp-7-2021.pdf",
    "label": "Naskah",
    "byte": 441125,
    "sha256": "b7f7ee14095a9763a0d673e182f988d844425ad3c51a1ce58b53514bf0f306f8"
+  }
+ ],
+ "peraturan-lkpp-12-2018": [
+  {
+   "nama": "peraturan-lkpp-12-2018.pdf",
+   "label": "Naskah",
+   "byte": 563196,
+   "sha256": "a8ec1ba3514996a6e478b652569d3c31b0a25fc1542eabc831af2e9e62791848"
   }
  ],
  "surat-edaran-3-2026": [
@@ -589,6 +693,14 @@
    "sha256": "d8ff6e4dac0e9c2dd55f537b855fa902a917d515e968773057057eee62476d54"
   }
  ],
+ "kepmen-pu-602-kpts-m-2023": [
+  {
+   "nama": "kepmen-pu-602-kpts-m-2023.pdf",
+   "label": "Naskah",
+   "byte": 375916,
+   "sha256": "97db5e6a25770de126db96a955919d771e780220652550d51b147534f0bb0a7b"
+  }
+ ],
  "uu-9-2015": [
   {
    "nama": "uu-9-2015.pdf",
@@ -749,6 +861,22 @@
    "sha256": "d4e3f5a0fc5f63f893fff9f68d39c8710168e0e2176c2b1f59f12dc6802a5b03"
   }
  ],
+ "uu-15-2004": [
+  {
+   "nama": "uu-15-2004.pdf",
+   "label": "Naskah",
+   "byte": 147654,
+   "sha256": "6d24de6687786dc2a1db39a53e7544c42f1ba5adff95e932ff078de0aae5a9db"
+  }
+ ],
+ "uu-15-2006": [
+  {
+   "nama": "uu-15-2006.pdf",
+   "label": "Naskah",
+   "byte": 48757,
+   "sha256": "431e3a2a8199cea1e268b122d5fd3ff4baa8b00b5f07050f8da8d6a68366e62d"
+  }
+ ],
  "pp-28-2025": [
   {
    "nama": "pp-28-2025.pdf",
@@ -859,6 +987,22 @@
    "sha256": "0d15baeb2bfeb2d245dbb2b2b00d72375630d74994103b5124aa74594f776a37"
   }
  ],
+ "permendagri-108-2016": [
+  {
+   "nama": "permendagri-108-2016.pdf",
+   "label": "Naskah",
+   "byte": 79894420,
+   "sha256": "a8af0f71a373dbd73d86af61ec96d86859c57ed533a58f5b60dd9197e26528e1"
+  }
+ ],
+ "uu-11-2020": [
+  {
+   "nama": "uu-11-2020.pdf",
+   "label": "Naskah",
+   "byte": 14954353,
+   "sha256": "70b88855a92b1d0c648902872924739b029d6e8e925429e39581269148e9501d"
+  }
+ ],
  "pp-7-2021": [
   {
    "nama": "pp-7-2021.pdf",
@@ -873,6 +1017,28 @@
    "label": "Naskah",
    "byte": 21073273,
    "sha256": "fb69bb7e6dc32020fcc6c6ec8181a1a5b0439809ac4d49a633d54ca03673086e"
+  }
+ ],
+ "perpres-54-2010": [
+  {
+   "nama": "perpres-54-2010.pdf",
+   "label": "Naskah",
+   "byte": 321413,
+   "sha256": "bc9645046f9afca6cac4118288a4f584d0acc5bc5d4d5bfce3f1a95a21c00080"
+  },
+  {
+   "nama": "perpres-54-2010-batang-tubuh.pdf",
+   "label": "Batang tubuh",
+   "byte": 666559,
+   "sha256": "ba2cb16aacf18a0a796837675baadbf3cb73a575ddc723bd8b39691660335281"
+  }
+ ],
+ "uu-5-2014": [
+  {
+   "nama": "uu-5-2014.pdf",
+   "label": "Naskah",
+   "byte": 503034,
+   "sha256": "7c80a4e58b75f5ea401fbf1fa7f0d7fc0155fda9d603198e28e8a94af4f13e26"
   }
  ],
  "pmk-211-2019": [
@@ -953,6 +1119,14 @@
    "label": "Naskah",
    "byte": 260940,
    "sha256": "27a630958ba1066df3407313bdbf7f2cd0642cb707de98e0861797c191c6e691"
+  }
+ ],
+ "uu-14-1985": [
+  {
+   "nama": "uu-14-1985.pdf",
+   "label": "Naskah",
+   "byte": 137750,
+   "sha256": "ffab554c3f4d516f7614b2b8a09b5da2c8cf80b6d24334609c34f1e1877cce54"
   }
  ],
  "uu-3-2009": [
@@ -1267,6 +1441,14 @@
    "sha256": "bb1b96bed829f9f096aabc1f13b00f420c6bd7c4235716d58e63ebd48ff6bbca"
   }
  ],
+ "uu-21-2011": [
+  {
+   "nama": "uu-21-2011.pdf",
+   "label": "Naskah",
+   "byte": 488537,
+   "sha256": "13aa4cdb46c6adad06c6c1575f5f18c9a2b734816aa4023abba3f3a78e4ac086"
+  }
+ ],
  "uu-4-2026": [
   {
    "nama": "uu-4-2026.pdf",
@@ -1483,6 +1665,14 @@
    "sha256": "f889824e540092676ad4d3c432a87eab8302cd4de4af4c0883f7b0b07921c637"
   }
  ],
+ "uu-21-2008": [
+  {
+   "nama": "uu-21-2008.pdf",
+   "label": "Naskah",
+   "byte": 223080,
+   "sha256": "ba044926efef1ab4d9ce708fa715dcd549532ed3ed257d9b9640b61d91c48ecd"
+  }
+ ],
  "permen-esdm-12-2021": [
   {
    "nama": "permen-esdm-12-2021.pdf",
@@ -1497,6 +1687,14 @@
    "label": "Naskah",
    "byte": 1676277,
    "sha256": "62553c5140531a32d5dd47315d32204b9bfd599456dbaf8c6272251485696a2f"
+  }
+ ],
+ "uu-16-2012": [
+  {
+   "nama": "uu-16-2012.pdf",
+   "label": "Naskah",
+   "byte": 251108,
+   "sha256": "0df78cd4209ac33441e54ce635f91e6cb40c1fdb492bca9650a117044d6b7137"
   }
  ],
  "permen-bumn-per-2-mbu-03-2023": [
@@ -1653,6 +1851,12 @@
    "label": "Naskah",
    "byte": 240083,
    "sha256": "4f9e821100200bfdceabf277c09847c373e3e9b535212cf12699342e6f9ceb60"
+  },
+  {
+   "nama": "keputusan-deputi-lkpp-11-2026-lampiran.pdf",
+   "label": "Lampiran",
+   "byte": 190835,
+   "sha256": "70c53ab27df581bfee8ddb145b9042cc696ed37a94ae95641765eb7cb5838524"
   }
  ],
  "keputusan-deputi-lkpp-13-2026": [
@@ -1747,6 +1951,14 @@
    "sha256": "a2744c76f33c1677ad50cb8915baeadfe4d03bbd534d4dd4e02034e6d4ca00ee"
   }
  ],
+ "uu-43-2009": [
+  {
+   "nama": "uu-43-2009.pdf",
+   "label": "Naskah",
+   "byte": 229861,
+   "sha256": "0d8de0e5709ef44d0007ded233f838a2cb47b7c677b08f12d4b57de44965b2e9"
+  }
+ ],
  "uu-3-2020": [
   {
    "nama": "uu-3-2020.pdf",
@@ -1801,6 +2013,12 @@
    "label": "Naskah",
    "byte": 2219727,
    "sha256": "9619ce30d6d86b47ddee7a546761e92ad5321e09fd83a5e3dffcc5c9e0775502"
+  },
+  {
+   "nama": "keputusan-kepala-lkpp-132-2026-lampiran.pdf",
+   "label": "Lampiran",
+   "byte": 640650,
+   "sha256": "cab7f8ceadcd89a8a58bf6d022f4144b341bf0b9a6b803c6f0aadacf76e4f721"
   }
  ],
  "permen-pu-10-2026": [
@@ -1809,6 +2027,54 @@
    "label": "Naskah",
    "byte": 1527023,
    "sha256": "d8fd44316d7b07ac4858d2455c3b359b57711738b1f7889cce5fc3509e20aee7"
+  }
+ ],
+ "permen-bumn-per-05-mbu-2008": [
+  {
+   "nama": "permen-bumn-per-05-mbu-2008.pdf",
+   "label": "Naskah",
+   "byte": 1423501,
+   "sha256": "0a67da7c0298a2de381f313b5fb917b08dbae17a6052a0eee2bee8d86d4be5e7"
+  }
+ ],
+ "permen-bumn-per-15-mbu-2012": [
+  {
+   "nama": "permen-bumn-per-15-mbu-2012.pdf",
+   "label": "Naskah",
+   "byte": 2467241,
+   "sha256": "e6ebad79eb50ca266999c6e38af3dcd848c8fadb70983819b16aac005c30b81c"
+  }
+ ],
+ "permen-bumn-per-08-mbu-12-2019": [
+  {
+   "nama": "permen-bumn-per-08-mbu-12-2019.pdf",
+   "label": "Naskah",
+   "byte": 5947747,
+   "sha256": "585153493e7287737a3f8745599054f0f10a60fc49cb55f36623771c25c31b0e"
+  }
+ ],
+ "permendagri-118-2018": [
+  {
+   "nama": "permendagri-118-2018.pdf",
+   "label": "Naskah",
+   "byte": 520836,
+   "sha256": "2ce5688293dad6f32794a2f3ff6e1d7fcf0f961fe1a2d030ff7706b2793a4d7b"
+  }
+ ],
+ "permenperin-16-m-ind-per-2-2011": [
+  {
+   "nama": "permenperin-16-m-ind-per-2-2011.pdf",
+   "label": "Naskah",
+   "byte": 50469,
+   "sha256": "a211abf57f76642e85512f52dd3491e2e427bd8d3dfb097406fbd178d0d5fae8"
+  }
+ ],
+ "permenperin-35-2025": [
+  {
+   "nama": "permenperin-35-2025.pdf",
+   "label": "Naskah",
+   "byte": 2448648,
+   "sha256": "d381fc0e04dcec6bce7774e3724ed25ddf3bd2a0f0646e458d031bbb9c31f505"
   }
  ],
  "pmk-87-2026": [
@@ -1977,6 +2243,1024 @@
    "label": "Naskah",
    "byte": 643475,
    "sha256": "faeb09b52e884c01f023ad694e6efea885b8fba3e2bb2c97b4ae4b0317113c08"
+  }
+ ],
+ "peraturan-menteri-ketenagakerjaan-nomor-7-tahun-2026-tentang-pekerjaan-alih-daya": [
+  {
+   "nama": "peraturan-menteri-ketenagakerjaan-nomor-7-tahun-2026-tentang-pekerjaan-alih-daya.pdf",
+   "label": "Naskah",
+   "byte": 266860,
+   "sha256": "08f6cf8a70ceb7b63014e04fe7f6e087edd3049865a6822e9509ab226baa4fbb"
+  }
+ ],
+ "pmk-91-2026": [
+  {
+   "nama": "pmk-91-2026.pdf",
+   "label": "Naskah",
+   "byte": 2661056,
+   "sha256": "278597c92a8c32bc7fc2c79798fe27ae2fb7642ab8a4f2bdc9e0ff07450c2dff"
+  }
+ ],
+ "peraturan-menteri-kesehatan-nomor-5-tahun-2026-tentang-perbekalan-kesehatan": [
+  {
+   "nama": "peraturan-menteri-kesehatan-nomor-5-tahun-2026-tentang-perbekalan-kesehatan.pdf",
+   "label": "Naskah",
+   "byte": 1928593,
+   "sha256": "ca7dae60375d10f6a2b5ad86bdee8c789514677395688f5672c8cc4562e8e8f9"
+  }
+ ],
+ "keputusan-menteri-kesehatan-nomor-hk-01-07-menkes-971-2025-tentang-pedoman-teknis-tata-kelola-pengadaan-barang-jasa-pemerintah-di-lingkungan-kementerian-kesehatan": [
+  {
+   "nama": "keputusan-menteri-kesehatan-nomor-hk-01-07-menkes-971-2025-tentang-pedoman-teknis-tata-kelola-pengadaan-barang-jasa-pemerintah-di-lingkungan-kementerian-kesehatan.pdf",
+   "label": "Naskah",
+   "byte": 2893621,
+   "sha256": "176dd02f657445956a9499c58b6d2fbe7fee81dbc115d2f205ff3c6098535cb9"
+  }
+ ],
+ "peraturan-badan-pengawasan-keuangan-dan-pembangunan-nomor-6-tahun-2026-tentang-pedoman-pengawasan-intern-pengadaan-barang-jasa-pemerintah": [
+  {
+   "nama": "peraturan-badan-pengawasan-keuangan-dan-pembangunan-nomor-6-tahun-2026-tentang-pedoman-pengawasan-intern-pengadaan-barang-jasa-pemerintah.pdf",
+   "label": "Naskah",
+   "byte": 17575559,
+   "sha256": "3a6741e985d3db5a26bb29339a1f98c1d0d44ff952d8a4a0912aea900786f5c3"
+  }
+ ],
+ "peraturan-ketua-komisi-pengawas-persaingan-usaha-nomor-3-tahun-2023-tentang-pedoman-larangan-persekongkolan-dalam-tender": [
+  {
+   "nama": "peraturan-ketua-komisi-pengawas-persaingan-usaha-nomor-3-tahun-2023-tentang-pedoman-larangan-persekongkolan-dalam-tender.pdf",
+   "label": "Naskah",
+   "byte": 300125,
+   "sha256": "4b1e63673a56f3110a04487a3a2780a47c5ece03070b97570cff53cbea6cc772"
+  }
+ ],
+ "permen-pupr-7-2019": [
+  {
+   "nama": "permen-pupr-7-2019.pdf",
+   "label": "Naskah",
+   "byte": 359481,
+   "sha256": "0baa836df2820da2bc9bbb29ab7afff68ea11715e8056d9a8bc98698ee90eafe"
+  }
+ ],
+ "peraturan-lkpp-2-2025": [
+  {
+   "nama": "peraturan-lkpp-2-2025.pdf",
+   "label": "Naskah",
+   "byte": 577353,
+   "sha256": "e4c3d6795e07099d410d1892f9c609abb36be0c8b7c1fd73d559f0b2264e7fbc"
+  }
+ ],
+ "peraturan-lkpp-16-2018": [
+  {
+   "nama": "peraturan-lkpp-16-2018.pdf",
+   "label": "Naskah",
+   "byte": 397965,
+   "sha256": "5019dae4cac2a29a631a6ed9208ec42ac3c73eb9970d176525d147868a32e248"
+  }
+ ],
+ "peraturan-lkpp-17-2018": [
+  {
+   "nama": "peraturan-lkpp-17-2018.pdf",
+   "label": "Naskah",
+   "byte": 659041,
+   "sha256": "f3727fac096eb75cfa09b4ea5a8b821f56208893791ff5f023c3343d1936f5f7"
+  }
+ ],
+ "peraturan-lkpp-18-2018": [
+  {
+   "nama": "peraturan-lkpp-18-2018.pdf",
+   "label": "Naskah",
+   "byte": 544180,
+   "sha256": "e57f61f3ab80d45e5fb6ff437592d34f7980ed0830eb61bdfd6d50d7f25001bb"
+  }
+ ],
+ "surat-edaran-4-2024": [
+  {
+   "nama": "surat-edaran-4-2024.pdf",
+   "label": "Naskah",
+   "byte": 92245,
+   "sha256": "4a3d86866f7ab290f16a542b3e89fb117c63d912d70013487325931c7a51f98d"
+  }
+ ],
+ "surat-edaran-8-2024": [
+  {
+   "nama": "surat-edaran-8-2024.pdf",
+   "label": "Naskah",
+   "byte": 183908,
+   "sha256": "473b87f324c2971d06bfe9e78dc8d5ff1fa9ccbccd7a8d41c0ef4c1a9e0d471a"
+  }
+ ],
+ "surat-edaran-5-2024": [
+  {
+   "nama": "surat-edaran-5-2024.pdf",
+   "label": "Naskah",
+   "byte": 157824,
+   "sha256": "38d31395576b05452a6cebc7a8d0b6900a6abdf9c0e24f1c73463b34122301d1"
+  }
+ ],
+ "surat-edaran-3-2025": [
+  {
+   "nama": "surat-edaran-3-2025.pdf",
+   "label": "Naskah",
+   "byte": 158138,
+   "sha256": "43a5df64c96f794ceec573ac49087a0e4588764a6ee33961562701f4684f204b"
+  }
+ ],
+ "peraturan-lkpp-1-2026": [
+  {
+   "nama": "peraturan-lkpp-1-2026.pdf",
+   "label": "Naskah",
+   "byte": 4815103,
+   "sha256": "ff513323a727b5648988ccae3e91774c2ac138b818309336adaa9a64b0479960"
+  }
+ ],
+ "peraturan-lkpp-1-2025": [
+  {
+   "nama": "peraturan-lkpp-1-2025.pdf",
+   "label": "Naskah",
+   "byte": 4417317,
+   "sha256": "b2bc224da49552563acc7fe43fb358bc695f106f630ed78c08f610c4a829583b"
+  }
+ ],
+ "peraturan-lkpp-29-2018": [
+  {
+   "nama": "peraturan-lkpp-29-2018.pdf",
+   "label": "Naskah",
+   "byte": 811315,
+   "sha256": "6cc9cd38c3fd8f53f5c63838f0fa62bbaf08ec493e139b0b538b4b05795aa4d8"
+  }
+ ],
+ "peraturan-lkpp-5-2022": [
+  {
+   "nama": "peraturan-lkpp-5-2022.pdf",
+   "label": "Naskah",
+   "byte": 1829130,
+   "sha256": "578834c47ea8684773bdf640ed75ac55bc8774063bc86d6ab480c289aa1fcd87"
+  }
+ ],
+ "peraturan-lkpp-3-2024": [
+  {
+   "nama": "peraturan-lkpp-3-2024.pdf",
+   "label": "Naskah",
+   "byte": 376593,
+   "sha256": "e292fd6059d668872a34d95ce8df9827c28fdff9d8017423cb95fd17fda851d8"
+  }
+ ],
+ "peraturan-lkpp-1-2023": [
+  {
+   "nama": "peraturan-lkpp-1-2023.pdf",
+   "label": "Naskah",
+   "byte": 2906639,
+   "sha256": "9702990c291976ebb4b7c0303b825b42bc8c18bbf194bf71432d6a35025c82b3"
+  }
+ ],
+ "peraturan-lkpp-1-2022": [
+  {
+   "nama": "peraturan-lkpp-1-2022.pdf",
+   "label": "Naskah",
+   "byte": 516289,
+   "sha256": "33db4dc341525bcf84e292c35a33e3aa16bf8b46fbcc3f3be014e97a58d6b62b"
+  }
+ ],
+ "peraturan-lkpp-2-2021": [
+  {
+   "nama": "peraturan-lkpp-2-2021.pdf",
+   "label": "Naskah",
+   "byte": 1112578,
+   "sha256": "32c43c723786edc096530e604d3cdf02405420ff665ed4016ef6afc6918f3243"
+  }
+ ],
+ "peraturan-lkpp-6-2022": [
+  {
+   "nama": "peraturan-lkpp-6-2022.pdf",
+   "label": "Naskah",
+   "byte": 508775,
+   "sha256": "46c2a001871f2525799784a84735b0f077b1d8204e353b73af78b14c86fe37a2"
+  }
+ ],
+ "peraturan-lkpp-6-2021": [
+  {
+   "nama": "peraturan-lkpp-6-2021.pdf",
+   "label": "Naskah",
+   "byte": 148855,
+   "sha256": "47f0b3026f3b0003df3b1a829ee853780ef9172aed2acb37460d0a390f8ab958"
+  }
+ ],
+ "peraturan-lkpp-8-2022": [
+  {
+   "nama": "peraturan-lkpp-8-2022.pdf",
+   "label": "Naskah",
+   "byte": 463662,
+   "sha256": "3bffb9055acf4354f9b1cffa65b9984b925bd72a30c69f59cdf30d9c34801b73"
+  }
+ ],
+ "surat-edaran-5-2025": [
+  {
+   "nama": "surat-edaran-5-2025.pdf",
+   "label": "Naskah",
+   "byte": 376571,
+   "sha256": "22efd141f196a81cd489375d82a540e8c463c684a54b1bdcd9c0aa45990d7595"
+  }
+ ],
+ "keputusan-kepala-lkpp-74-2026": [
+  {
+   "nama": "keputusan-kepala-lkpp-74-2026.pdf",
+   "label": "Naskah",
+   "byte": 1603954,
+   "sha256": "937d5a2e39234dc6b844c79aae80a68b0b7b75db27660d7edc9845d10c50c14d"
+  },
+  {
+   "nama": "keputusan-kepala-lkpp-74-2026-lampiran.pdf",
+   "label": "Lampiran",
+   "byte": 277149,
+   "sha256": "d70da5b06b7b42ce4da7b0b3febc5dd416d313d8e76436bcb79d1a01c8e9b82d"
+  }
+ ],
+ "surat-edaran-bersama-1-2025": [
+  {
+   "nama": "surat-edaran-bersama-1-2025.pdf",
+   "label": "Naskah",
+   "byte": 1251059,
+   "sha256": "5e7f109c465bbd4a1382ba8843db56c436d02ed80120580e74f22d0cea557a77"
+  }
+ ],
+ "keputusan-kepala-lkpp-157-2024": [
+  {
+   "nama": "keputusan-kepala-lkpp-157-2024.pdf",
+   "label": "Naskah",
+   "byte": 2158132,
+   "sha256": "5d72a0b5609d68abeed6bbdbfed4ac7ba700ec3a435064010901ece1e7fc9e03"
+  }
+ ],
+ "keputusan-kepala-lkpp-18-2026": [
+  {
+   "nama": "keputusan-kepala-lkpp-18-2026.pdf",
+   "label": "Naskah",
+   "byte": 1141258,
+   "sha256": "8538203a791a9fef8d4046523531dc831885054fd2af1aa03cdb664d2ef7452b"
+  },
+  {
+   "nama": "keputusan-kepala-lkpp-18-2026-lampiran.pdf",
+   "label": "Lampiran",
+   "byte": 207829,
+   "sha256": "db217a4145758e99cf9bf300be860168ae6373979a3ce13f4b529be6f748c3d9"
+  }
+ ],
+ "keputusan-deputi-lkpp-4-2025": [
+  {
+   "nama": "keputusan-deputi-lkpp-4-2025.pdf",
+   "label": "Naskah",
+   "byte": 547774,
+   "sha256": "233e6e55d0fca6760451c0f14b02e3a814bb3d1d3c86ca810bf31b52f79e952f"
+  }
+ ],
+ "keputusan-deputi-lkpp-1-2025": [
+  {
+   "nama": "keputusan-deputi-lkpp-1-2025.pdf",
+   "label": "Naskah",
+   "byte": 1217790,
+   "sha256": "40bf120d1add9eef4bbc482037cf84aba1327ef4be438b832866f93be7b3195c"
+  }
+ ],
+ "keputusan-deputi-lkpp-2-2025": [
+  {
+   "nama": "keputusan-deputi-lkpp-2-2025.pdf",
+   "label": "Naskah",
+   "byte": 641363,
+   "sha256": "8ee218ceadb5d64bc0e9ce22b21e183b5636cb958dd67d4cac7ca30ff67b776b"
+  }
+ ],
+ "keputusan-deputi-lkpp-3-2025": [
+  {
+   "nama": "keputusan-deputi-lkpp-3-2025.pdf",
+   "label": "Naskah",
+   "byte": 612175,
+   "sha256": "243122c9a809572e3bbceb8ac5b3d0c584a27663b56d5fca254d929155dd08f1"
+  }
+ ],
+ "keputusan-deputi-lkpp-5-2025": [
+  {
+   "nama": "keputusan-deputi-lkpp-5-2025.pdf",
+   "label": "Naskah",
+   "byte": 645451,
+   "sha256": "c52bcc897ae73e917a64568145e3fb4ccc3b931d634c9c3973159dba8c97e521"
+  }
+ ],
+ "keputusan-deputi-lkpp-2-2026": [
+  {
+   "nama": "keputusan-deputi-lkpp-2-2026.pdf",
+   "label": "Naskah",
+   "byte": 1010880,
+   "sha256": "b79d5ecf239b1fd84d395877e0f310fe78240d55f99d182e1495e5a1566e57e9"
+  },
+  {
+   "nama": "keputusan-deputi-lkpp-2-2026-lampiran.pdf",
+   "label": "Lampiran",
+   "byte": 500599,
+   "sha256": "26072b83a3ab1417a792e9b413cc7ad237a3a1a9b9aa467bc1a06c68d64d3840"
+  }
+ ],
+ "keputusan-deputi-lkpp-6-2021": [
+  {
+   "nama": "keputusan-deputi-lkpp-6-2021.pdf",
+   "label": "Naskah",
+   "byte": 1886249,
+   "sha256": "cca9f685f5c4257793c7f682fcc39797946eedaf702e3be56862bbda68729365"
+  }
+ ],
+ "keputusan-deputi-lkpp-4-2022": [
+  {
+   "nama": "keputusan-deputi-lkpp-4-2022.pdf",
+   "label": "Naskah",
+   "byte": 1771402,
+   "sha256": "497822c6ef83dec81eb6e62ff818e38c0e25b33211a304a1878493acee6bfc42"
+  }
+ ],
+ "keputusan-deputi-lkpp-10-2021": [
+  {
+   "nama": "keputusan-deputi-lkpp-10-2021.pdf",
+   "label": "Naskah",
+   "byte": 374650,
+   "sha256": "5c188a308aab0c65c0580cebf4e8b250bcc99c2647de459ff543dc9768c4fc55"
+  }
+ ],
+ "keputusan-deputi-lkpp-2-2023": [
+  {
+   "nama": "keputusan-deputi-lkpp-2-2023.pdf",
+   "label": "Naskah",
+   "byte": 481940,
+   "sha256": "9fa2914a34d729e812b1318d2c6da2caf1bd9181cabaa06f6a0051de77804d89"
+  }
+ ],
+ "keputusan-deputi-lkpp-2-2024": [
+  {
+   "nama": "keputusan-deputi-lkpp-2-2024.pdf",
+   "label": "Naskah",
+   "byte": 775786,
+   "sha256": "685732a21cb5d8b89528232696a2e04e0c37c36e34015c2a4e9ebdb95d49de24"
+  }
+ ],
+ "keputusan-deputi-lkpp-29-2024": [
+  {
+   "nama": "keputusan-deputi-lkpp-29-2024.pdf",
+   "label": "Naskah",
+   "byte": 1369545,
+   "sha256": "d8eb09dda6ac6151c13a42a7e8128beabd8b1be5917fd53c156a3dd67b15c315"
+  }
+ ],
+ "surat-edaran-4-2021": [
+  {
+   "nama": "surat-edaran-4-2021.pdf",
+   "label": "Naskah",
+   "byte": 6284002,
+   "sha256": "60ce9aa7492f673e86f1f375ad57564c2455d600279c0dcd16ed5bb49ab50294"
+  }
+ ],
+ "surat-edaran-1-2026": [
+  {
+   "nama": "surat-edaran-1-2026.pdf",
+   "label": "Naskah",
+   "byte": 1218635,
+   "sha256": "4fd287fff308cb2058ba9fff6da19a6b502a0d40903e345252a6d073129b3a3f"
+  }
+ ],
+ "surat-edaran-2-2024": [
+  {
+   "nama": "surat-edaran-2-2024.pdf",
+   "label": "Naskah",
+   "byte": 99966,
+   "sha256": "3bec6e8c028a59b1d6f756c5fc10a31627c7685cf89d776fba9ff6da435c4bca"
+  }
+ ],
+ "surat-edaran-3-2024": [
+  {
+   "nama": "surat-edaran-3-2024.pdf",
+   "label": "Naskah",
+   "byte": 7376949,
+   "sha256": "e3fc5ceb4353949e8429de38ffb85fa2b1d880c169d69fac053cdb8fa82ef5d6"
+  }
+ ],
+ "surat-edaran-16-2022": [
+  {
+   "nama": "surat-edaran-16-2022.pdf",
+   "label": "Naskah",
+   "byte": 204567,
+   "sha256": "fd191bf103fb4f838f6e4c6792ffab9329489de97481c67ad2a8e150e2f42b39"
+  }
+ ],
+ "surat-edaran-1-2021": [
+  {
+   "nama": "surat-edaran-1-2021.pdf",
+   "label": "Naskah",
+   "byte": 1669149,
+   "sha256": "b33d3531eb6a0f2b3b2494d1bbe959f21e10e1ad7da6cf22017236a449c4a94a"
+  }
+ ],
+ "surat-edaran-16-2020": [
+  {
+   "nama": "surat-edaran-16-2020.pdf",
+   "label": "Naskah",
+   "byte": 614667,
+   "sha256": "46f809fe1cf465b8d2ce2e04cacfdb96c4d0df01f72da14e9f920f541f4c6f82"
+  }
+ ],
+ "peraturan-lkpp-8-2018": [
+  {
+   "nama": "peraturan-lkpp-8-2018.pdf",
+   "label": "Naskah",
+   "byte": 1065036,
+   "sha256": "2f9e53fe00d97363a773ddf08220af11c56d168e666809b0f8b581567fcd2797"
+  }
+ ],
+ "peraturan-lkpp-13-2018": [
+  {
+   "nama": "peraturan-lkpp-13-2018.pdf",
+   "label": "Naskah",
+   "byte": 641993,
+   "sha256": "c30b98040ef3584757de7dc259dec30f9bd7d3d02bdf510e7cf19443e05a5d61"
+  }
+ ],
+ "peraturan-lkpp-14-2018": [
+  {
+   "nama": "peraturan-lkpp-14-2018.pdf",
+   "label": "Naskah",
+   "byte": 432226,
+   "sha256": "2a94798d0c592379fe4759bd7bbed2255d233c8dfb040f629f53963c6798403a"
+  }
+ ],
+ "peraturan-lkpp-15-2018": [
+  {
+   "nama": "peraturan-lkpp-15-2018.pdf",
+   "label": "Naskah",
+   "byte": 180706,
+   "sha256": "0dbcd1e7184a0f7804026c059a21f5837ee47ac78353e2e199d80fd045079f6e"
+  }
+ ],
+ "surat-edaran-9-2024": [
+  {
+   "nama": "surat-edaran-9-2024.pdf",
+   "label": "Naskah",
+   "byte": 325212,
+   "sha256": "aade93fd1a844a51def74b3e926dc8a70b5e47e796f602275fbbffea909c3caf"
+  }
+ ],
+ "surat-edaran-2-2025": [
+  {
+   "nama": "surat-edaran-2-2025.pdf",
+   "label": "Naskah",
+   "byte": 155265,
+   "sha256": "c464e1cbad07f8adb2622a96624302f0c2d7a8c7b36ffa7544c61a535e78830c"
+  }
+ ],
+ "peraturan-lkpp-19-2019": [
+  {
+   "nama": "peraturan-lkpp-19-2019.pdf",
+   "label": "Naskah",
+   "byte": 234039,
+   "sha256": "29e37ab714a19efa2e0f069389f8d610af6069db303f7efc9bc58c65358bce6d"
+  }
+ ],
+ "keputusan-deputi-lkpp-15-2026": [
+  {
+   "nama": "keputusan-deputi-lkpp-15-2026.pdf",
+   "label": "Naskah",
+   "byte": 1662149,
+   "sha256": "d9d2528458c00875bf9c86ac49b4f448468d35d4f4ace775a589adbbbfb4154f"
+  },
+  {
+   "nama": "keputusan-deputi-lkpp-15-2026-lampiran.pdf",
+   "label": "Lampiran",
+   "byte": 537811,
+   "sha256": "6d8a95452004184f56f358bdc9d3cdb6251cdc57c8c8282cc449c4c790524d70"
+  }
+ ],
+ "keputusan-deputi-lkpp-14-2026": [
+  {
+   "nama": "keputusan-deputi-lkpp-14-2026.pdf",
+   "label": "Naskah",
+   "byte": 1635294,
+   "sha256": "4c600289e09be7dd223c22e99470626ea21d5670faeebd8e09f5d229bcb75ca0"
+  },
+  {
+   "nama": "keputusan-deputi-lkpp-14-2026-lampiran.pdf",
+   "label": "Lampiran",
+   "byte": 141366,
+   "sha256": "2bf263bf85661b022a6930adb493d0db9050e96b1942bac75aeb57d01710acdd"
+  }
+ ],
+ "keputusan-deputi-lkpp-8-2026": [
+  {
+   "nama": "keputusan-deputi-lkpp-8-2026.pdf",
+   "label": "Naskah",
+   "byte": 1016335,
+   "sha256": "d81046a465c7d92b7c7dcf823b673c00bbc3b69265deadc26fa6bf62bdf9cdd6"
+  },
+  {
+   "nama": "keputusan-deputi-lkpp-8-2026-lampiran.pdf",
+   "label": "Lampiran",
+   "byte": 190272,
+   "sha256": "c7c0672879bf61e249d95be7d4ca71e7a49f8565b684501d0bba57b9b71b0178"
+  }
+ ],
+ "keputusan-deputi-lkpp-6-2026": [
+  {
+   "nama": "keputusan-deputi-lkpp-6-2026.pdf",
+   "label": "Naskah",
+   "byte": 615431,
+   "sha256": "2da82db35fdb5cd076c164abff04837413ef445d0b7d6f109a3beab55d17c0dd"
+  },
+  {
+   "nama": "keputusan-deputi-lkpp-6-2026-lampiran.pdf",
+   "label": "Lampiran",
+   "byte": 105841,
+   "sha256": "06eeda2528042acd5a1ff33384bff1234dec358ed13f07b6a90831f23c0223b6"
+  }
+ ],
+ "keputusan-deputi-lkpp-5-2026": [
+  {
+   "nama": "keputusan-deputi-lkpp-5-2026.pdf",
+   "label": "Naskah",
+   "byte": 605696,
+   "sha256": "c6cd54e18416495aac271216b39f04a958eff71e10d7a59d6cd4b6af320f0f78"
+  },
+  {
+   "nama": "keputusan-deputi-lkpp-5-2026-lampiran.pdf",
+   "label": "Lampiran",
+   "byte": 96103,
+   "sha256": "85f7f11a97ec1befa7400efc587fc16bea42b48d0d1f13a89c2276000f32e210"
+  }
+ ],
+ "keputusan-deputi-lkpp-3-2026": [
+  {
+   "nama": "keputusan-deputi-lkpp-3-2026.pdf",
+   "label": "Naskah",
+   "byte": 800903,
+   "sha256": "8dd938b0941eb4608a48d16e650e41326c978330b99f414ee6cdd7b09d8f3132"
+  }
+ ],
+ "surat-edaran-47-se-dk-2026": [
+  {
+   "nama": "surat-edaran-47-se-dk-2026-batang-tubuh.pdf",
+   "label": "Batang tubuh",
+   "byte": 1051423,
+   "sha256": "cb350d0dc076d1b3064ffa2646cfe4946f8d26aabe19563f39829db36170e48b"
+  },
+  {
+   "nama": "surat-edaran-47-se-dk-2026-lampiran-i.pdf",
+   "label": "Lampiran I",
+   "byte": 5246337,
+   "sha256": "e1dcfb6df5038579edd55c91853024389d69b5b96304cd046dcf611d7bc01603"
+  },
+  {
+   "nama": "surat-edaran-47-se-dk-2026-lampiran-ii.pdf",
+   "label": "Lampiran II",
+   "byte": 3752154,
+   "sha256": "f7d4cd6d28ea9a9e879dbcdd2efae9a0c89a8754f932da7ee6bd6c33a1afbe8f"
+  },
+  {
+   "nama": "surat-edaran-47-se-dk-2026-lampiran-iii.pdf",
+   "label": "Lampiran III",
+   "byte": 1501664,
+   "sha256": "48e6a02a7d2dacd9d837dc91e7843e5c8eac76b718eff9596f91ed6f7f3ab956"
+  },
+  {
+   "nama": "surat-edaran-47-se-dk-2026-lampiran-iv.pdf",
+   "label": "Lampiran IV",
+   "byte": 40188115,
+   "sha256": "bb114230cc7445524125f313aa9abfe5602a5088f84f7b40239fea6e657d01d3"
+  },
+  {
+   "nama": "surat-edaran-47-se-dk-2026-lampiran-v.pdf",
+   "label": "Lampiran V",
+   "byte": 21577263,
+   "sha256": "78e391305aded09a0b156711b7c7f0d7ce1e314317c87744808cadff36b036c0"
+  },
+  {
+   "nama": "surat-edaran-47-se-dk-2026-lampiran-vi.pdf",
+   "label": "Lampiran VI",
+   "byte": 56624433,
+   "sha256": "64dfd7d14751dcd5032c9f2c35c4971fa121afcbbf49180abf7a4bf66c3e9202"
+  },
+  {
+   "nama": "surat-edaran-47-se-dk-2026-lampiran-vii.pdf",
+   "label": "Lampiran VII",
+   "byte": 1305832,
+   "sha256": "d4663a0211e7f8b705e9db699ffe047790ba48c05ae1838cdd92bb43b7c6c276"
+  }
+ ],
+ "surat-edaran-182-se-dk-2025": [
+  {
+   "nama": "surat-edaran-182-se-dk-2025-batang-tubuh.pdf",
+   "label": "Batang tubuh",
+   "byte": 4035946,
+   "sha256": "15747a4baa883cf5436caf9700cecc512f1a33dd624796c7d764bf26861b155a"
+  }
+ ],
+ "surat-edaran-30-se-dk-2025": [
+  {
+   "nama": "surat-edaran-30-se-dk-2025.pdf",
+   "label": "Naskah",
+   "byte": 569162,
+   "sha256": "1eba9039b499611f795c9cd73e795ff2679b01afe2c6fb1c4e44602dab6446ee"
+  }
+ ],
+ "surat-edaran-68-se-dk-2024": [
+  {
+   "nama": "surat-edaran-68-se-dk-2024-batang-tubuh.pdf",
+   "label": "Batang tubuh",
+   "byte": 2874724,
+   "sha256": "55ab0b10b39f9ddbe8f3cc471f15ffc6ef1e728d98a185aab5e8e55c8794da2c"
+  }
+ ],
+ "surat-edaran-73-se-dk-2023": [
+  {
+   "nama": "surat-edaran-73-se-dk-2023.pdf",
+   "label": "Naskah",
+   "byte": 71979489,
+   "sha256": "f4315dee7c3809468383ae573d50977a55c1335079fd48a22e635f19aef7994b"
+  }
+ ],
+ "keputusan-dirjen-114-kpts-dk-2024": [
+  {
+   "nama": "keputusan-dirjen-114-kpts-dk-2024.pdf",
+   "label": "Naskah",
+   "byte": 2116167,
+   "sha256": "b6ba1f806aff6623b134d1a592e15b005d4e134decf81b0bf70c794f8c84cd80"
+  }
+ ],
+ "keputusan-deputi-lkpp-11-2025": [
+  {
+   "nama": "keputusan-deputi-lkpp-11-2025.pdf",
+   "label": "Naskah",
+   "byte": 288073,
+   "sha256": "336f85277b2ddc58ca8be9ee57f32d841e3c68add98ebaccbc2fc54da255b6b8"
+  }
+ ],
+ "keputusan-deputi-lkpp-9-2025": [
+  {
+   "nama": "keputusan-deputi-lkpp-9-2025.pdf",
+   "label": "Naskah",
+   "byte": 256645,
+   "sha256": "c6df58fad051f938769c3e8fb3b4bd397df8b508776d6452b10e279ae5446520"
+  }
+ ],
+ "keputusan-deputi-lkpp-21-2025": [
+  {
+   "nama": "keputusan-deputi-lkpp-21-2025.pdf",
+   "label": "Naskah",
+   "byte": 492069,
+   "sha256": "0b1e154fb63fc31b4ce0481f7bf828d0c9f45cd1ac784f5f72aabff7bfc71ec0"
+  }
+ ],
+ "keputusan-deputi-lkpp-4-2026": [
+  {
+   "nama": "keputusan-deputi-lkpp-4-2026.pdf",
+   "label": "Naskah",
+   "byte": 604291,
+   "sha256": "2dd20f81dec8d2f1350299178699e51097c116e6f4e0a737941750d6dd3d995e"
+  },
+  {
+   "nama": "keputusan-deputi-lkpp-4-2026-lampiran.pdf",
+   "label": "Lampiran",
+   "byte": 802024,
+   "sha256": "4e954140fbc2879cbda800ab9ef1b4140d65ef98f74c81721baadba9a14d25d1"
+  }
+ ],
+ "keputusan-kepala-lkpp-126-2025": [
+  {
+   "nama": "keputusan-kepala-lkpp-126-2025.pdf",
+   "label": "Naskah",
+   "byte": 278341,
+   "sha256": "234c2c8bfc02bd713b63d71aace1d8e864f1518839a8149dc3c6665db31347f0"
+  }
+ ],
+ "keputusan-kepala-lkpp-290-2024": [
+  {
+   "nama": "keputusan-kepala-lkpp-290-2024.pdf",
+   "label": "Naskah",
+   "byte": 367462,
+   "sha256": "981db6473a00ca31e72cff166a43f9c33bb4fcb7f5d38f09c70a6235bad67724"
+  }
+ ],
+ "keputusan-deputi-lkpp-3-2024": [
+  {
+   "nama": "keputusan-deputi-lkpp-3-2024.pdf",
+   "label": "Naskah",
+   "byte": 1456734,
+   "sha256": "58e60033b4feba52d52b4d3e7f7910bd7ae5f73a6ba0e7ca45de5cfc5e355114"
+  }
+ ],
+ "keputusan-deputi-lkpp-1-2023": [
+  {
+   "nama": "keputusan-deputi-lkpp-1-2023.pdf",
+   "label": "Naskah",
+   "byte": 1592933,
+   "sha256": "2532d98d53eae97959dc5287fb98b20406598cf669124d31771d2d2b441e9d1d"
+  }
+ ],
+ "keputusan-deputi-lkpp-1-2022": [
+  {
+   "nama": "keputusan-deputi-lkpp-1-2022.pdf",
+   "label": "Naskah",
+   "byte": 1469750,
+   "sha256": "ed81792a4abac90e3b4395de3a2d6873d6504092426d23c90d993b40d295ba8e"
+  }
+ ],
+ "pp-55-2022": [
+  {
+   "nama": "pp-55-2022.pdf",
+   "label": "Naskah",
+   "byte": 13014729,
+   "sha256": "110443f869e4ef2314a2752dd0f57744c9d1f3c07bce233c62ac9d6151a0aaf6"
+  }
+ ],
+ "pp-20-2026": [
+  {
+   "nama": "pp-20-2026.pdf",
+   "label": "Naskah",
+   "byte": 1696526,
+   "sha256": "d7ae11ff492bd12fe5a937ab5a354937e6cac578b92a923d25247fd10eb7f913"
+  }
+ ],
+ "pp-35-2021": [
+  {
+   "nama": "pp-35-2021.pdf",
+   "label": "Naskah",
+   "byte": 2516999,
+   "sha256": "d1f40e0c2fe3410631b71241ca98ca071a2c87be5af3c412a8aae24223b7ec20"
+  }
+ ],
+ "instruksi-presiden-nomor-2-tahun-2022-tentang-percepatan-peningkatan-penggunaan-produk-dalam-negeri-dan-produk-usaha": [
+  {
+   "nama": "instruksi-presiden-nomor-2-tahun-2022-tentang-percepatan-peningkatan-penggunaan-produk-dalam-negeri-dan-produk-usaha.pdf",
+   "label": "Naskah",
+   "byte": 826171,
+   "sha256": "63b5cefaf7669c18881e290e89ef0be09631950c1caa713ceb59487a03f1890a"
+  }
+ ],
+ "pp-96-2021": [
+  {
+   "nama": "pp-96-2021.pdf",
+   "label": "Naskah",
+   "byte": 6226263,
+   "sha256": "d77cb7c05f41c993ba2024739e8a1c8326d501bb271ef62eee7bbe19827a4617"
+  }
+ ],
+ "pp-25-2024": [
+  {
+   "nama": "pp-25-2024.pdf",
+   "label": "Naskah",
+   "byte": 3194745,
+   "sha256": "eea448c6fe9a17dd39481ccc9691b8d2e986465318cd8cec9411eb3b29fed78b"
+  }
+ ],
+ "pp-39-2025": [
+  {
+   "nama": "pp-39-2025.pdf",
+   "label": "Naskah",
+   "byte": 5200726,
+   "sha256": "a3c3387976bee15f2a4bba2ed7587911caf5275c3af375a8829908960127ca69"
+  }
+ ],
+ "pp-71-2010": [
+  {
+   "nama": "pp-71-2010.pdf",
+   "label": "Naskah",
+   "byte": 5286585,
+   "sha256": "7b118eacfb229f83e6c4eb7184ddc8940ef58c8d43ef676131867d2e9a45560f"
+  }
+ ],
+ "uu-28-2026": [
+  {
+   "nama": "uu-28-2026.pdf",
+   "label": "Naskah",
+   "byte": 5921602,
+   "sha256": "a1a5cb30a3b5b8d32c3bb1c5c02c808a5d544a2c17c9f0ef9a6911403f32e621"
+  }
+ ],
+ "perpres-82-2023": [
+  {
+   "nama": "perpres-82-2023.pdf",
+   "label": "Naskah",
+   "byte": 1075552,
+   "sha256": "0b2d71b86c9ccc51dd1a79472904d5553dc6e84f9d2fd02006a0e4bc1245cbac"
+  }
+ ],
+ "perpres-95-2018": [
+  {
+   "nama": "perpres-95-2018.pdf",
+   "label": "Naskah",
+   "byte": 5129598,
+   "sha256": "988e284746b196560b518de3b73a545e39d30655d31507a505d6d6a4c2ee3ff8"
+  }
+ ],
+ "pmk-164-2023": [
+  {
+   "nama": "pmk-164-2023.pdf",
+   "label": "Naskah",
+   "byte": 15828748,
+   "sha256": "beb4f6d3a3f171e7187a6e1605d2d10807fc3f6f36caf4940a735ef0c18294e8"
+  }
+ ],
+ "pmk-172-pmk-06-2020": [
+  {
+   "nama": "pmk-172-pmk-06-2020.pdf",
+   "label": "Naskah",
+   "byte": 3695585,
+   "sha256": "367198cc6519be0333645ff12e0286e33a1c84c417960cb7c6254602d8458fbe"
+  }
+ ],
+ "pp-34-2006": [
+  {
+   "nama": "pp-34-2006.pdf",
+   "label": "Naskah",
+   "byte": 165042,
+   "sha256": "b43cf058584568d10e60c9a7c68578326929c61ef0742b11314574bfbfcf8b33"
+  }
+ ],
+ "peraturan-lkpp-3-2025": [
+  {
+   "nama": "peraturan-lkpp-3-2025.pdf",
+   "label": "Naskah",
+   "byte": 696341,
+   "sha256": "237213e3099a8becef9fbce52915a8989e1dc94c49fc2361eefba5bbd9f21ce5"
+  }
+ ],
+ "keputusan-kepala-lkpp-201-2024": [
+  {
+   "nama": "keputusan-kepala-lkpp-201-2024.pdf",
+   "label": "Naskah",
+   "byte": 1535604,
+   "sha256": "8de5c497c56853c57e4226bec743a5abf14e629234aa3bbba2c76ab843f2e6c1"
+  }
+ ],
+ "keputusan-kepala-lkpp-142-2026": [
+  {
+   "nama": "keputusan-kepala-lkpp-142-2026.pdf",
+   "label": "Naskah",
+   "byte": 2232368,
+   "sha256": "0232509b63e965dc1c27474045878f535dc412e15be4f866815196214e4bdc2b"
+  },
+  {
+   "nama": "keputusan-kepala-lkpp-142-2026-lampiran.pdf",
+   "label": "Lampiran",
+   "byte": 1296517,
+   "sha256": "4f58fe308fe52f1e90a7308feca59cc71863c188559bf73891f13e30c10d08fc"
+  }
+ ],
+ "keputusan-kepala-lkpp-63-2026": [
+  {
+   "nama": "keputusan-kepala-lkpp-63-2026.pdf",
+   "label": "Naskah",
+   "byte": 1585504,
+   "sha256": "9a8507252a913666d447225b25e65e9cec98451a08828e09c1ba50bcd749ba33"
+  },
+  {
+   "nama": "keputusan-kepala-lkpp-63-2026-lampiran.pdf",
+   "label": "Lampiran",
+   "byte": 691934,
+   "sha256": "bb86c57b33b564badbff5181739e15b55d5ce5e940285cbddd3fce63eafcaf60"
+  }
+ ],
+ "keputusan-kepala-lkpp-35-2026": [
+  {
+   "nama": "keputusan-kepala-lkpp-35-2026.pdf",
+   "label": "Naskah",
+   "byte": 1178383,
+   "sha256": "989d748e5a9130f64fbb75668732b9e4d0b943ce6295dc93e0d83b2d2fe486f8"
+  },
+  {
+   "nama": "keputusan-kepala-lkpp-35-2026-lampiran.pdf",
+   "label": "Lampiran",
+   "byte": 384514,
+   "sha256": "619e459a4e1a4a59bad56f25264d7d8f095b5b24f2ffbb901d354c9cb48e2331"
+  }
+ ],
+ "pmk-1-2026": [
+  {
+   "nama": "pmk-1-2026.pdf",
+   "label": "Naskah",
+   "byte": 1160407,
+   "sha256": "d2a1ffe926a020c178e88348e974a9199e6fc746ef7884bb72e12a5cbc29a2af"
+  }
+ ],
+ "pmk-54-2025": [
+  {
+   "nama": "pmk-54-2025.pdf",
+   "label": "Naskah",
+   "byte": 1460736,
+   "sha256": "77857b932602e5c46431155b82d3ebcfc3111e9289927b218f4316445a09b3f0"
+  }
+ ],
+ "perpres-27-2019": [
+  {
+   "nama": "perpres-27-2019.pdf",
+   "label": "Naskah",
+   "byte": 463076,
+   "sha256": "887d0b2dd18be89e2bc3aaa915786daf03f8007c05ea65cd7832315c70e2a3e7"
+  }
+ ],
+ "peraturan-lkpp-2-2023": [
+  {
+   "nama": "peraturan-lkpp-2-2023.pdf",
+   "label": "Naskah",
+   "byte": 612110,
+   "sha256": "33b75b18832b6d4b2db0ba9370da0a82a1de1ecdf5789265d28a8484de854e92"
+  }
+ ],
+ "permendagri-79-2022": [
+  {
+   "nama": "permendagri-79-2022.pdf",
+   "label": "Naskah",
+   "byte": 845694,
+   "sha256": "8016b416c14103d04bb992437c4b4f9db5c40bed93a55efb911dd428130ec54a"
+  }
+ ],
+ "peraturan-mahkamah-agung-nomor-6-tahun-2018-tentang-pedoman-penyelesaian-sengketa-administrasi-pemerintahan-setelah-menempuh-upaya-administratif": [
+  {
+   "nama": "peraturan-mahkamah-agung-nomor-6-tahun-2018-tentang-pedoman-penyelesaian-sengketa-administrasi-pemerintahan-setelah-menempuh-upaya-administratif.pdf",
+   "label": "Naskah",
+   "byte": 248555,
+   "sha256": "ebf4e7afb006f931d482003a2c3c98e4faccaaeb28a67b6f3e36db894d909e4d"
+  }
+ ],
+ "pp-16-2018": [
+  {
+   "nama": "pp-16-2018.pdf",
+   "label": "Naskah",
+   "byte": 1475385,
+   "sha256": "aa2226daa83ccf52514a15841e2095a70941c935c22a75d893f49be05e181ec8"
+  }
+ ],
+ "uu-30-2009": [
+  {
+   "nama": "uu-30-2009.pdf",
+   "label": "Naskah",
+   "byte": 143633,
+   "sha256": "4cb3ae117809af83c0cd5df99743aeef301009ff6e3055bc772061153f53c241"
+  }
+ ],
+ "uu-27-2022": [
+  {
+   "nama": "uu-27-2022.pdf",
+   "label": "Naskah",
+   "byte": 2977828,
+   "sha256": "ed952dea04b87d14ecf037f9f324a65d50b396ddd34fc28ddf9ff014391971f6"
+  }
+ ],
+ "pp-94-2021": [
+  {
+   "nama": "pp-94-2021.pdf",
+   "label": "Naskah",
+   "byte": 2416108,
+   "sha256": "0ad3bf0e512dc84096e49f0f1cafd8b293a73c2f646ae433d7422756bd074150"
+  }
+ ],
+ "uu-1-2025": [
+  {
+   "nama": "uu-1-2025.pdf",
+   "label": "Naskah",
+   "byte": 9729958,
+   "sha256": "94c44baa989346b321835a35686fc0ff0002458e4bad012bcbe8bb2165ee3d5c"
+  }
+ ],
+ "uu-2-2025": [
+  {
+   "nama": "uu-2-2025.pdf",
+   "label": "Naskah",
+   "byte": 4694971,
+   "sha256": "d028674a86e8ec58de146e80e67d734d79c4a6ce0d0ac2fee4d6bf5e127679f3"
+  }
+ ],
+ "pp-51-2023": [
+  {
+   "nama": "pp-51-2023.pdf",
+   "label": "Naskah",
+   "byte": 2769139,
+   "sha256": "44de8376b488f4cf0f910660c05ac6e6044282b4c7c23b4e0e0b0e0881d349b8"
+  }
+ ],
+ "uu-3-2024": [
+  {
+   "nama": "uu-3-2024.pdf",
+   "label": "Naskah",
+   "byte": 2412244,
+   "sha256": "2f3bd5079b792cb82af35f51874b37a951f6425895cc8f6dddb712e653f1e010"
+  }
+ ],
+ "peraturan-lkpp-12-2021": [
+  {
+   "nama": "peraturan-lkpp-12-2021.pdf",
+   "label": "Naskah",
+   "byte": 44405012,
+   "sha256": "32e5c8f424d85e2bad7003c677974be43cc9f20f920430892395685d2f77260f"
+  }
+ ],
+ "peraturan-lkpp-9-2021": [
+  {
+   "nama": "peraturan-lkpp-9-2021.pdf",
+   "label": "Naskah",
+   "byte": 1312578,
+   "sha256": "c8ff068008e394530aeea24c3a784da5f33ce18f0af1a20440329a81b201f555"
   }
  ]
 }
