@@ -39,7 +39,7 @@ for f in sorted(glob.glob(W+'/konten/regulasi/*.md')):
             t = re.search(r'regulasi/([^)]+)\.md', x); riw.append([a, t[1] if t else '', polos(x)])
     catatan = polos((re.search(r'^> (.*)$', b, re.M) or ['',''])[1])
     catatan = re.sub(r'^(Status hukum: [^.]*\.|Tidak berlaku lagi\.)\s*', '', catatan)
-    catatan = re.sub(r'Diperiksa terhadap sumber resmi per [\d-]+\.\s*|Halaman ini disimpan sebagai arsip sejarah regulasi\.', '', catatan).strip()
+    catatan = re.sub(r'Diperiksa (?:terhadap sumber resmi )?per [\d-]+\.\s*|Halaman ini disimpan sebagai arsip sejarah regulasi\.', '', catatan).strip()
     kel = next((k for k,_,r in KEL if re.search(r, tentang, re.I)), 'lain')
     if j == 'KUHPerdata': kel = 'hukum'
     if tanpa_nomor: kel = 'pbj'

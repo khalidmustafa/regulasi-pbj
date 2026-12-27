@@ -12,12 +12,13 @@ BL = 'Januari Februari Maret April Mei Juni Juli Agustus September Oktober Novem
 for r in R: r['url'] = r['url'] or T.get(r['id'], '')
 def tgl(s):
     m = re.fullmatch(r'(\d{4})-(\d\d)-(\d\d)', s or ''); return f'{int(m[3])} {BL[int(m[2])-1]} {m[1]}' if m else (s or '')
-kls = lambda s: '' if s == 'Berlaku' else 'u' if re.search('^Berlaku|sebagian', s) else 'x'
+kls = lambda s: '' if s == 'Berlaku' else 'u' if re.search('^Berlaku|sebagian|^Belum', s) else 'x'
 ukuran = lambda b: f'{b/2**20:.1f}'.replace('.', ',')+' MB' if b >= 2**20 else f'{max(1, b//1024)} KB'
 aset = {}
 panjang = lambda r: re.sub(rf'/{r["y"]}$', f' Tahun {r["y"]}', r['kode'])
 lengkap = lambda r: f'{panjang(r)} tentang {r["tentang"]}' if r['n'] or r['id'] == 'kuhperdata' else r['judul']
-berlaku = lambda r: kls(r['s']) != 'x'
+PASTI = 'Belum dapat dipastikan'
+berlaku = lambda r: kls(r['s']) != 'x' and r['s'] != PASTI
 JUDUL_KEL = {'pbj':'Regulasi PBJ Pemerintah','konstruksi':'Regulasi Jasa Konstruksi','bumn':'Regulasi Pengadaan BUMN, BUMD, dan BLU','keuangan':'Regulasi Keuangan Negara dan Daerah terkait Pengadaan','pajak':'Regulasi Perpajakan terkait Pengadaan','usaha':'Regulasi Usaha, Perizinan, dan Tenaga Kerja terkait Pengadaan','infra':'Regulasi Infrastruktur, Energi, dan Lahan','pegawai':'Regulasi Aparatur dan Kelembagaan Pengadaan','hukum':'Regulasi Hukum dan Penegakan terkait Pengadaan','lain':'Regulasi Lain terkait Pengadaan'}
 ldjson = lambda d: '<script type="application/ld+json">'+json.dumps(d, ensure_ascii=False).replace('<', '\\u003c')+'</script>'
 def remah(*a):
@@ -74,7 +75,8 @@ def rinci(r):
     riw = ''.join(f'<h3>{e(a)}</h3><ul>'+''.join(f'<li>{nama(x)}</li>' for x in b)+'</ul>' for a, b in g.items()) or '<p class="m">Belum tercatat perubahan atau pencabutan.</p>'
     isi = f'''<div class="band jdl"><div class="w"><a href="../daftar/">Semua regulasi</a> / <a href="../kelompok/{r['kel']}/">{e(KEL[r['kel']])}</a><p class="kode">{e(r['kode'])} <span class="s {k}">{e(r['s'])}</span></p><h1>{e(r['tentang'])}</h1><div class="aksi">{aksi}</div>{'' if host or berkas else '<p style="margin-top:12px">Tautan naskah resmi belum tercatat.</p>'}</div></div>
 <section><div class="w">{aw}<div class="rinci"><div class="blok"><h2>Kutipan pasal{f" ({len(pas)})" if pas else ""}</h2>{kut}</div><aside>{bk}<div class="blok"><h2>Data regulasi</h2><dl>{dl}</dl></div><div class="blok riw"><h2>Riwayat</h2>{riw}</div></aside></div></div></section><script src="../aset/{aset['rinci.js']}"></script>'''
-    ld = {'@context':'https://schema.org','@type':'Legislation','name':r['judul'],'legislationIdentifier':r['kode'],'legislationType':r['jenis'],'inLanguage':'id','url':f'{BASE}/{r["id"]}/','legislationLegalForce':'https://schema.org/'+('NotInForce' if k == 'x' else 'PartiallyInForce' if 'sebagian' in r['s'] else 'InForce')}
+    ld = {'@context':'https://schema.org','@type':'Legislation','name':r['judul'],'legislationIdentifier':r['kode'],'legislationType':r['jenis'],'inLanguage':'id','url':f'{BASE}/{r["id"]}/'}
+    if r['s'] != PASTI: ld['legislationLegalForce'] = 'https://schema.org/'+('NotInForce' if k == 'x' else 'PartiallyInForce' if 'sebagian' in r['s'] else 'InForce')
     if r['mulai']: ld['legislationDateVersion'] = r['mulai']
     if r['url']: ld['sameAs'] = r['url']
     desk = f'{panjang(r)}: {r["s"].lower()}. {r["judul"]}. Riwayat perubahan'+(f', {len(pas)} kutipan pasal,' if pas else '')+(' serta PDF.' if berkas else ' dan tautan naskah resmi.' if r['url'] else '.')
@@ -101,15 +103,15 @@ def daftar():
     isi = f'<section><div class="w dft"><h1 class="jh">Daftar regulasi PBJ</h1><div class="sar">{sar}<button id="hapus" type="button">Hapus saringan</button></div><div><h2 id="jml" aria-live="polite">{len(R)} regulasi</h2><ul id="hasil">{"".join(baris(r, "../") for r in urut)}</ul><button id="lagi" type="button" hidden>Tampilkan lebih banyak</button></div></div></section><script src="../aset/{aset["daftar.js"]}"></script>'
     return halaman('daftar/', f'Daftar Regulasi Pengadaan Barang/Jasa (PBJ) dan Statusnya | {NAMA}', f'Daftar {len(R)} regulasi pengadaan, dapat disaring menurut kelompok, jenis, tahun, dan status.', isi, '../', 'daftar')
 def kelompok(k):
-    a = sorted((r for r in R if r['kel'] == k), key=lambda r: (r['y'], r['mulai']), reverse=True); h = [r for r in a if berlaku(r)]; x = [r for r in a if not berlaku(r)]
+    a = sorted((r for r in R if r['kel'] == k), key=lambda r: (r['y'], r['mulai']), reverse=True); h = [r for r in a if berlaku(r)]; b = [r for r in a if r['s'] == PASTI]; x = [r for r in a if kls(r['s']) == 'x']
     bag = lambda j, L: f'<h2>{j} ({len(L)})</h2><ul>{"".join(baris(r, "../../") for r in L)}</ul>' if L else ''
     lain = ''.join(f'<li><a href="../{q}/">{e(l)}</a></li>' for q, l in META['kel'] if q != k)
-    isi = f'<section><div class="w t"><h1>{e(JUDUL_KEL[k])}</h1><p>{len(a)} regulasi, {len(h)} di antaranya masih berlaku. Data per {tgl(META["tanggal"])}.</p>{bag("Masih berlaku", h)}{bag("Tidak berlaku lagi", x)}<h2>Kelompok lain</h2><ul>{lain}</ul></div></section>'
+    isi = f'<section><div class="w t"><h1>{e(JUDUL_KEL[k])}</h1><p>{len(a)} regulasi, {len(h)} di antaranya masih berlaku. Data per {tgl(META["tanggal"])}.</p>{bag("Masih berlaku", h)}{bag("Status belum dapat dipastikan", b)}{bag("Tidak berlaku lagi", x)}<h2>Kelompok lain</h2><ul>{lain}</ul></div></section>'
     return halaman(f'kelompok/{k}/', f'{JUDUL_KEL[k]}: Daftar dan Status | {NAMA}', f'{JUDUL_KEL[k]}: {len(a)} regulasi, {len(h)} masih berlaku. Antara lain '+', '.join(r['kode'] for r in h[:4])+'. Lengkap dengan status, riwayat perubahan, dan naskahnya.', isi, '../../', 'daftar', tambahan=ldjson(remah(('Beranda', ''), (KEL[k], f'kelompok/{k}/'))))
 def tentang():
     c = sum(not r['url'] for r in R)
     np = f'<li><b>Berkas PDF.</b> {len(PDF)} regulasi mempunyai salinan PDF dari arsip KMP. Salinan tanpa lampiran diberi keterangan. Hasil ketik ulang tidak ditampilkan.</li>' if PDF_ON else ''
-    isi = f'''<section><div class="w t"><h1>Tentang pustaka ini</h1><p>Pustaka ini mengumpulkan regulasi yang dipakai dalam pengadaan barang/jasa di Indonesia: pemerintah, BUMN, BUMD, BLU, dan sektor terkait.</p><ul><li><b>Bukan sumber hukum.</b> Situs ini dikelola KMP, bukan situs resmi pemerintah. Bila ada perbedaan, yang berlaku adalah naskah resmi dari instansi penerbit.</li><li><b>Sumber data.</b> {len(R)} regulasi dan {f"{sum(map(len, PASAL.values())):,}".replace(",", ".")} kutipan pasal dari <a href="https://wiki.pengadaan.id">Wiki PBJ</a>, data per {tgl(META['tanggal'])}.</li><li><b>Status hukum.</b> Setiap regulasi mencantumkan tanggal terakhir statusnya diperiksa. Status dapat berubah sesudah tanggal itu.</li><li><b>Naskah resmi.</b> Tombol di halaman regulasi menuju situs instansi. {c} regulasi belum mempunyai tautan.</li>{np}<li><b>Kelompok.</b> Disusun menurut judul regulasi untuk memudahkan penelusuran.</li><li><b>Privasi.</b> Situs ini tidak memasang cookie dan tidak meminta pengunjung masuk.</li></ul></div></section>'''
+    isi = f'''<section><div class="w t"><h1>Tentang pustaka ini</h1><p>Pustaka ini mengumpulkan regulasi yang dipakai dalam pengadaan barang/jasa di Indonesia: pemerintah, BUMN, BUMD, BLU, dan sektor terkait.</p><ul><li><b>Bukan sumber hukum.</b> Situs ini dikelola KMP, bukan situs resmi pemerintah. Bila ada perbedaan, yang berlaku adalah naskah resmi dari instansi penerbit.</li><li><b>Sumber data.</b> {len(R)} regulasi dan {f"{sum(map(len, PASAL.values())):,}".replace(",", ".")} kutipan pasal dari <a href="https://wiki.pengadaan.id">Wiki PBJ</a>, data per {tgl(META['tanggal'])}.</li><li><b>Status hukum.</b> Setiap regulasi mencantumkan tanggal terakhir statusnya diperiksa. Tanda "Belum dapat dipastikan" berarti pencabutannya belum ditemukan, tetapi keberlakuannya perlu ditanyakan kepada instansi penerbit. Status dapat berubah sesudah tanggal itu.</li><li><b>Naskah resmi.</b> Tombol di halaman regulasi menuju situs instansi. {c} regulasi belum mempunyai tautan.</li>{np}<li><b>Kelompok.</b> Disusun menurut judul regulasi untuk memudahkan penelusuran.</li><li><b>Privasi.</b> Situs ini tidak memasang cookie dan tidak meminta pengunjung masuk.</li></ul></div></section>'''
     return halaman('tentang/', f'Tentang | {NAMA}', 'Sumber data, status hukum, dan batas pustaka regulasi pengadaan yang dikelola KMP.', isi, '../', 'tentang', cari=False)
 shutil.rmtree(P, ignore_errors=True); os.makedirs(P+'/aset')
 for f in os.listdir(A+'/aset'):
