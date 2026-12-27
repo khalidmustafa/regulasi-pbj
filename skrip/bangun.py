@@ -16,6 +16,7 @@ kls = lambda s: '' if s == 'Berlaku' else 'u' if re.search('^Berlaku|sebagian', 
 ukuran = lambda b: f'{b/2**20:.1f}'.replace('.', ',')+' MB' if b >= 2**20 else f'{max(1, b//1024)} KB'
 aset = {}
 panjang = lambda r: re.sub(rf'/{r["y"]}$', f' Tahun {r["y"]}', r['kode'])
+lengkap = lambda r: f'{panjang(r)} tentang {r["tentang"]}' if r['n'] or r['id'] == 'kuhperdata' else r['judul']
 berlaku = lambda r: kls(r['s']) != 'x'
 JUDUL_KEL = {'pbj':'Regulasi PBJ Pemerintah','konstruksi':'Regulasi Jasa Konstruksi','bumn':'Regulasi Pengadaan BUMN, BUMD, dan BLU','keuangan':'Regulasi Keuangan Negara dan Daerah terkait Pengadaan','pajak':'Regulasi Perpajakan terkait Pengadaan','usaha':'Regulasi Usaha, Perizinan, dan Tenaga Kerja terkait Pengadaan','infra':'Regulasi Infrastruktur, Energi, dan Lahan','pegawai':'Regulasi Aparatur dan Kelembagaan Pengadaan','hukum':'Regulasi Hukum dan Penegakan terkait Pengadaan','lain':'Regulasi Lain terkait Pengadaan'}
 ldjson = lambda d: '<script type="application/ld+json">'+json.dumps(d, ensure_ascii=False).replace('<', '\\u003c')+'</script>'
@@ -77,7 +78,7 @@ def rinci(r):
     if r['mulai']: ld['legislationDateVersion'] = r['mulai']
     if r['url']: ld['sameAs'] = r['url']
     desk = f'{panjang(r)}: {r["s"].lower()}. {r["judul"]}. Riwayat perubahan'+(f', {len(pas)} kutipan pasal,' if pas else '')+(' serta PDF.' if berkas else ' dan tautan naskah resmi.' if r['url'] else '.')
-    return halaman(r['id']+'/', f'{panjang(r)} tentang {r["tentang"]}{" (Dicabut)" if r["s"] == "Dicabut" else ""}{": status dan PDF" if berkas else ""} | {NAMA}', desk[:300], isi, '../', tambahan=ldjson(ld)+ldjson(remah(('Beranda', ''), (KEL[r['kel']], f'kelompok/{r["kel"]}/'), (r['kode'], r['id']+'/'))))
+    return halaman(r['id']+'/', f'{lengkap(r)}{" (Dicabut)" if r["s"] == "Dicabut" else ""}{": status dan PDF" if berkas else ""} | {NAMA}', desk[:300], isi, '../', tambahan=ldjson(ld)+ldjson(remah(('Beranda', ''), (KEL[r['kel']], f'kelompok/{r["kel"]}/'), (r['kode'], r['id']+'/'))))
 def beranda():
     kel = ''.join(f'<a href="kelompok/{k}/">{e(l)}<b>{sum(r["kel"] == k for r in R)}</b></a>' for k, l in META['kel'])
     inti = [BY[i] for i in ('perpres-16-2018','perpres-12-2021','perpres-46-2025','peraturan-lkpp-3-2026','peraturan-lkpp-2-2026','peraturan-lkpp-11-2021') if i in BY]

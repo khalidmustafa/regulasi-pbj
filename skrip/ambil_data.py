@@ -1,8 +1,8 @@
 """Menyusun data situs regulasi dari ekspor Wiki PBJ: python3 skrip/ambil_data.py <folder wiki-pbj>"""
 import sys, re, json, glob, os, collections, yaml
 W = sys.argv[1]; OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data')
-JENIS = {'KEPUTUSAN_MENTERI_KESEHATAN':'Keputusan Menteri Kesehatan','PERATURAN_BPKP':'Peraturan BPKP','PERATURAN_KPPU':'Peraturan KPPU','PERATURAN_MA':'Peraturan Mahkamah Agung','PERMENKES':'Peraturan Menteri Kesehatan','PERMENAKER':'Peraturan Menteri Ketenagakerjaan','PMK':'Peraturan Menteri Keuangan','PP':'Peraturan Pemerintah','UU':'Undang-Undang','Perpres':'Peraturan Presiden','Keppres':'Keputusan Presiden','INPRES':'Instruksi Presiden','PERATURAN_OJK':'Peraturan OJK','KEPUTUSAN_MENTERI_PUPR':'Keputusan Menteri PUPR','PERBUP':'Peraturan Bupati','PERATURAN_KEPALA_DAERAH':'Peraturan Gubernur','Perpol':'Peraturan Kepolisian','Permendagri':'Peraturan Menteri Dalam Negeri','KUHPerdata':'KUH Perdata'}
-PENDEK = {'KEPUTUSAN_MENTERI_KESEHATAN':'Kepmenkes','PERATURAN_BPKP':'Peraturan BPKP','PERATURAN_KPPU':'Peraturan KPPU','PERATURAN_MA':'Perma','PERMENKES':'Permenkes','PERMENAKER':'Permenaker','INPRES':'Inpres','PERATURAN_OJK':'POJK','KEPUTUSAN_MENTERI_PUPR':'Kepmen PUPR','PERBUP':'Perbup','PERATURAN_KEPALA_DAERAH':'Pergub','Peraturan LKPP':'Peraturan LKPP'}
+JENIS = {'Permendikdasmen':'Peraturan Menteri Pendidikan Dasar dan Menengah','INSTRUKSI_MENTERI_PUPR':'Instruksi Menteri PUPR','INSTRUKSI_MENTERI_PU':'Instruksi Menteri PU','SURAT_MENTERI':'Surat Menteri','PEDOMAN_TATA_KERJA_SKK_MIGAS':'Pedoman Tata Kerja SKK Migas','KEPUTUSAN_MENTERI_KESEHATAN':'Keputusan Menteri Kesehatan','PERATURAN_BPKP':'Peraturan BPKP','PERATURAN_KPPU':'Peraturan KPPU','PERATURAN_MA':'Peraturan Mahkamah Agung','PERMENKES':'Peraturan Menteri Kesehatan','PERMENAKER':'Peraturan Menteri Ketenagakerjaan','PMK':'Peraturan Menteri Keuangan','PP':'Peraturan Pemerintah','UU':'Undang-Undang','Perpres':'Peraturan Presiden','Keppres':'Keputusan Presiden','INPRES':'Instruksi Presiden','PERATURAN_OJK':'Peraturan OJK','KEPUTUSAN_MENTERI_PUPR':'Keputusan Menteri PUPR','PERBUP':'Peraturan Bupati','PERATURAN_KEPALA_DAERAH':'Peraturan Gubernur','Perpol':'Peraturan Kepolisian','Permendagri':'Peraturan Menteri Dalam Negeri','KUHPerdata':'KUH Perdata'}
+PENDEK = {'INSTRUKSI_MENTERI_PUPR':'Instruksi Menteri PUPR','INSTRUKSI_MENTERI_PU':'Instruksi Menteri PU','SURAT_MENTERI':'Surat Menteri','PEDOMAN_TATA_KERJA_SKK_MIGAS':'Pedoman SKK Migas','KEPUTUSAN_MENTERI_KESEHATAN':'Kepmenkes','PERATURAN_BPKP':'Peraturan BPKP','PERATURAN_KPPU':'Peraturan KPPU','PERATURAN_MA':'Perma','PERMENKES':'Permenkes','PERMENAKER':'Permenaker','INPRES':'Inpres','PERATURAN_OJK':'POJK','KEPUTUSAN_MENTERI_PUPR':'Kepmen PUPR','PERBUP':'Perbup','PERATURAN_KEPALA_DAERAH':'Pergub','Peraturan LKPP':'Peraturan LKPP'}
 # Kelompok diturunkan dari judul; urutan menentukan prioritas.
 KEL = [
  ('bumn','BUMN, BUMD, dan BLU',r'badan usaha milik|badan layanan umum|\bBLUD?\b'),
@@ -28,8 +28,11 @@ for f in sorted(glob.glob(W+'/konten/regulasi/*.md')):
     g = lambda k: (re.search(r'^- \*\*'+re.escape(k)+r':\*\* (.*)$', b, re.M) or ['',''])[1].strip()
     judul = ' '.join(d['title'].split()); j, n, y = g('Jenis'), g('Nomor'), g('Tahun')
     tentang = judul.split(' tentang ', 1)[1] if ' tentang ' in judul else judul
+    if j == 'LAINNYA': j = judul.split(' Nomor ', 1)[0]
     p = PENDEK.get(j, j)
-    kode = 'KUH Perdata' if j == 'KUHPerdata' else f'{p} {n}' + ('' if re.search(r'/'+y+r'$', n) else f'/{y}')
+    kode = 'KUH Perdata' if j == 'KUHPerdata' else f'{p} {n}' + ('' if re.search(r'/'+y+r'(/|$)', n) else f'/{y}')
+    tanpa_nomor = not n and j != 'KUHPerdata'  # panduan dan syarat layanan LKPP yang terbit tanpa nomor
+    if tanpa_nomor: j, kode = 'Panduan dan ketentuan layanan LKPP', judul.split(' (', 1)[0]
     riw = []
     for a, isi in re.findall(r'^\*\*([^*\n]+):\*\*\n\n((?:- .*\n?)+)', b.split('## Linimasa')[0], re.M):
         for x in re.findall(r'^- (.*)$', isi, re.M):
@@ -39,6 +42,7 @@ for f in sorted(glob.glob(W+'/konten/regulasi/*.md')):
     catatan = re.sub(r'Diperiksa terhadap sumber resmi per [\d-]+\.\s*|Halaman ini disimpan sebagai arsip sejarah regulasi\.', '', catatan).strip()
     kel = next((k for k,_,r in KEL if re.search(r, tentang, re.I)), 'lain')
     if j == 'KUHPerdata': kel = 'hukum'
+    if tanpa_nomor: kel = 'pbj'
     u = re.findall(r'https?://[^>\s)]+', g('Naskah resmi'))
     r = dict(id=id, kode=kode, jenis=JENIS.get(j, j), n=n, y=int(y), judul=judul, tentang=tentang, s=d['status_hukum'], cek=str(d['tanggal_cek']), mulai=g('Berlaku sejak'), akhir=g('Berlaku sampai'), url=u[0] if u else '', kel=kel, riw=riw, cat=catatan, nk=0)
     pas = []
