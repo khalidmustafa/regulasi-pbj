@@ -7492,5 +7492,105 @@
    "byte": 179179,
    "sha256": "84a94af5babd1c364eb6ce1d9c915dbe753e20a3ca60ff5ce7b606202dcf0dc6"
   }
+ ],
+ "instruksi-presiden-nomor-13-tahun-2026-tentang-percepatan-pembangunan-dan-operasionalisasi-budi-daya-ikan-tematik": [
+  {
+   "nama": "instruksi-presiden-nomor-13-tahun-2026-tentang-percepatan-pembangunan-dan-operasionalisasi-budi-daya-ikan-tematik.pdf",
+   "label": "Naskah",
+   "byte": 1083237,
+   "sha256": "eedbb4a3cf10c5af1a1a5341686b7147a980c8ef96bb386161a44bc23edd06db"
+  }
+ ],
+ "peraturan-otoritas-jasa-keuangan-nomor-1-pojk-05-2017-tentang-perizinan-usaha-dan-kelembagaan-lembaga-penjamin": [
+  {
+   "nama": "peraturan-otoritas-jasa-keuangan-nomor-1-pojk-05-2017-tentang-perizinan-usaha-dan-kelembagaan-lembaga-penjamin.pdf",
+   "label": "Naskah",
+   "byte": 677960,
+   "sha256": "6c50f3d6f6eab3dde2ba5ef7ba9dab62b24729fde4b9ac2b943ed14e1471d67f"
+  }
+ ],
+ "peraturan-otoritas-jasa-keuangan-nomor-10-tahun-2025-tentang-perubahan-atas-peraturan-otoritas-jasa-keuangan-nomor-1-pojk-05-2017-tentang-perizinan-usaha-dan-kelembagaan-lembaga-penjamin": [
+  {
+   "nama": "peraturan-otoritas-jasa-keuangan-nomor-10-tahun-2025-tentang-perubahan-atas-peraturan-otoritas-jasa-keuangan-nomor-1-pojk-05-2017-tentang-perizinan-usaha-dan-kelembagaan-lembaga-penjamin.pdf",
+   "label": "Naskah",
+   "byte": 885460,
+   "sha256": "b32afb8cfb91f5ad400d8ee25eca505107f50f15cc72e1a0b6ef30503372dfb6"
+  }
+ ],
+ "peraturan-otoritas-jasa-keuangan-nomor-11-tahun-2025-tentang-penyelenggaraan-usaha-lembaga-penjamin": [
+  {
+   "nama": "peraturan-otoritas-jasa-keuangan-nomor-11-tahun-2025-tentang-penyelenggaraan-usaha-lembaga-penjamin.pdf",
+   "label": "Naskah",
+   "byte": 1190848,
+   "sha256": "1c6909e96a44d7fd24428ff770a1fe7d177f5c1603e45f4bf7e2b80721f8cdf6"
+  }
+ ],
+ "peraturan-otoritas-jasa-keuangan-nomor-8-tahun-2024-tentang-produk-asuransi-dan-saluran-pemasaran-produk-asuransi": [
+  {
+   "nama": "peraturan-otoritas-jasa-keuangan-nomor-8-tahun-2024-tentang-produk-asuransi-dan-saluran-pemasaran-produk-asuransi.pdf",
+   "label": "Naskah",
+   "byte": 594029,
+   "sha256": "fceab3bc8dcb7b3bac81efe62e44786d8c3356058bbd3bca777039449d14f0d2"
+  }
+ ],
+ "permen-esdm-14-2026": [
+  {
+   "nama": "permen-esdm-14-2026.pdf",
+   "label": "Naskah",
+   "byte": 2908142,
+   "sha256": "aa8bdbdfbf4e8e2b6e8ddb79f31c15d0ae47441b791a14b7f07f62bcdae12da5"
+  }
+ ],
+ "perpres-117-2026": [
+  {
+   "nama": "perpres-117-2026.pdf",
+   "label": "Naskah",
+   "byte": 5884637,
+   "sha256": "93bc2d1dd5aed14672f40df7bcbac8b5bef9b6a4b017ce85861f758c765c39c6"
+  }
+ ],
+ "surat-edaran-900-1-15-1-10283-sj-2026": [
+  {
+   "nama": "surat-edaran-900-1-15-1-10283-sj-2026.pdf",
+   "label": "Naskah",
+   "byte": 48825336,
+   "sha256": "5b41af62eb5d9a5c13fe2647d056e4c763f1626438baefdf04858e544c0221f8"
+  }
+ ],
+ "peraturan-otoritas-jasa-keuangan-nomor-23-tahun-2023-tentang-perizinan-usaha-dan-kelembagaan-perusahaan-asuransi-perusahaan-asuransi-syariah-perusahaan-reasuransi-dan-perusahaan-reasuransi-syariah": [
+  {
+   "nama": "peraturan-otoritas-jasa-keuangan-nomor-23-tahun-2023-tentang-perizinan-usaha-dan-kelembagaan-perusahaan-asuransi-perusahaan-asuransi-syariah-perusahaan-reasuransi-dan-perusahaan-reasuransi-syariah.pdf",
+   "label": "Naskah",
+   "byte": 954995,
+   "sha256": "c4c6c87f1d1a306c2a85718d16002ab208308ad42645c622cd411815fcd57095"
+  }
+ ],
+ "surat-edaran-7-2026": [
+  {
+   "nama": "surat-edaran-7-2026.pdf",
+   "label": "Batang tubuh",
+   "byte": 1542434,
+   "sha256": "b622af06876c5b169e8027058727d8c2e836a3450713f3f3ed97f5d19a04afc6"
+  },
+  {
+   "nama": "surat-edaran-7-2026-lampiran.pdf",
+   "label": "Lampiran I sampai III",
+   "byte": 278086,
+   "sha256": "9e65b8f7a9d9413b8cc6d5b88ef965a600357062edb95bdfc0c41ccd3c3e3d37"
+  }
+ ],
+ "surat-otoritas-jasa-keuangan-nomor-s-306-nb-2-2021-tanggal-8-oktober-2021-hal-daftar-perusahaan-asuransi-umum-perusahaan-penjaminan-dan-konsorsium-yang-memiliki-izin-memasarkan-produk-suretyship-per-30-september-2021": [
+  {
+   "nama": "surat-otoritas-jasa-keuangan-nomor-s-306-nb-2-2021-tanggal-8-oktober-2021-hal-daftar-perusahaan-asuransi-umum-perusahaan-penjaminan-dan-konsorsium-yang-memiliki-izin-memasarkan-produk-suretyship-per-30-september-2021.pdf",
+   "label": "Naskah",
+   "byte": 829311,
+   "sha256": "6c9a5354cc6e24321cd58819f7ac66e279d9ce5514c7a717066d061634cca9d9"
+  },
+  {
+   "nama": "surat-otoritas-jasa-keuangan-nomor-s-306-nb-2-2021-tanggal-8-oktober-2021-hal-daftar-perusahaan-asuransi-umum-perusahaan-penjaminan-dan-konsorsium-yang-memiliki-izin-memasarkan-produk-suretyship-per-30-september-2021-pengumuman.pdf",
+   "label": "Pengumuman OJK",
+   "byte": 151153,
+   "sha256": "17e7612c7a51f52eeda6b32adb645b43ab1d6f5327350bb3780621111ba93caf"
+  }
  ]
 }
